@@ -1,6 +1,18 @@
 {
  "latest": [
   {
+   "waktu_wib": "22:18:57 WIB",
+   "tanggal": "29 Nov 2026",
+   "datetime_utc": "2026-11-29T15:18:57+00:00",
+   "lat": 0.1,
+   "lon": 124.09,
+   "mag": 5.1,
+   "depth_km": 10.0,
+   "wilayah": "32 km Tenggara BOLAANGUKI-BOLSEL-SULUT",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
    "waktu_wib": "08:30:49 WIB",
    "tanggal": "29 Nov 2026",
    "datetime_utc": "2026-11-29T01:30:49+00:00",
@@ -167,21 +179,69 @@
    "wilayah": "265 km Tenggara BURUSELATAN-MALUKU",
    "potensi": "Tidak berpotensi tsunami",
    "dirasakan": ""
-  },
-  {
-   "waktu_wib": "22:41:15 WIB",
-   "tanggal": "15 Nov 2026",
-   "datetime_utc": "2026-11-15T15:41:15+00:00",
-   "lat": 1.79,
-   "lon": 122.3,
-   "mag": 5.4,
-   "depth_km": 465.0,
-   "wilayah": "127 km BaratLaut GORONTALOUTARA-GORONTALO",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
   }
  ],
  "felt": [
+  {
+   "waktu_wib": "08:39:06 WIB",
+   "tanggal": "30 Nov 2026",
+   "datetime_utc": "2026-11-30T01:39:06+00:00",
+   "lat": -9.54,
+   "lon": 117.26,
+   "mag": 4.3,
+   "depth_km": 10.0,
+   "wilayah": "Pusat gempa berada di laut 98 km tenggara Sumbawa Barat",
+   "potensi": "",
+   "dirasakan": "II - III Kab. Sumbawa Barat, II - III Kab. Sumbawa"
+  },
+  {
+   "waktu_wib": "02:39:46 WIB",
+   "tanggal": "30 Nov 2026",
+   "datetime_utc": "2026-11-29T19:39:46+00:00",
+   "lat": -8.29,
+   "lon": 120.58,
+   "mag": 4.4,
+   "depth_km": 7.0,
+   "wilayah": "Pusat gempa berada di laut 38 km utara Ruteng, Manggarai",
+   "potensi": "",
+   "dirasakan": "II Kab. Manggarai"
+  },
+  {
+   "waktu_wib": "00:37:51 WIB",
+   "tanggal": "30 Nov 2026",
+   "datetime_utc": "2026-11-29T17:37:51+00:00",
+   "lat": -8.19,
+   "lon": 121.35,
+   "mag": 3.5,
+   "depth_km": 5.0,
+   "wilayah": "Pusat gempa berada di laut 54 km utara Mbay, Nagekeo",
+   "potensi": "",
+   "dirasakan": "II Kab. Manggarai"
+  },
+  {
+   "waktu_wib": "21:33:41 WIB",
+   "tanggal": "29 Nov 2026",
+   "datetime_utc": "2026-11-29T14:33:41+00:00",
+   "lat": -8.55,
+   "lon": 116.04,
+   "mag": 3.0,
+   "depth_km": 12.0,
+   "wilayah": "Pusat gempa berada di darat 18 km barat laut Lombok Barat",
+   "potensi": "",
+   "dirasakan": "III Kota Mataram"
+  },
+  {
+   "waktu_wib": "21:14:12 WIB",
+   "tanggal": "29 Nov 2026",
+   "datetime_utc": "2026-11-29T14:14:12+00:00",
+   "lat": -8.31,
+   "lon": 120.54,
+   "mag": 3.6,
+   "depth_km": 3.0,
+   "wilayah": "Pusat gempa berada di darat 35 km Utara Ruteng-Manggarai",
+   "potensi": "",
+   "dirasakan": "II - III Kab. Manggarai"
+  },
   {
    "waktu_wib": "15:30:40 WIB",
    "tanggal": "28 Nov 2026",
@@ -301,66 +361,6 @@
    "wilayah": "Pusat gempa berada di laut 53 km utara Ruteng-Manggarai",
    "potensi": "",
    "dirasakan": "II Kab. Manggarai"
-  },
-  {
-   "waktu_wib": "14:54:39 WIB",
-   "tanggal": "22 Nov 2026",
-   "datetime_utc": "2026-11-22T07:54:39+00:00",
-   "lat": 3.12,
-   "lon": 126.57,
-   "mag": 5.4,
-   "depth_km": 10.0,
-   "wilayah": "Pusat gempa berada di laut 98 km BaratDaya Melonguane",
-   "potensi": "",
-   "dirasakan": "II Tahuna"
-  },
-  {
-   "waktu_wib": "06:16:01 WIB",
-   "tanggal": "22 Nov 2026",
-   "datetime_utc": "2026-11-21T23:16:01+00:00",
-   "lat": -2.29,
-   "lon": 140.3,
-   "mag": 4.8,
-   "depth_km": 6.0,
-   "wilayah": "Pusat gempa berada di laut 35 km barat laut Sentani",
-   "potensi": "",
-   "dirasakan": "II - III Kota Jayapura, II - III Kab. Jayapura"
-  },
-  {
-   "waktu_wib": "02:52:18 WIB",
-   "tanggal": "22 Nov 2026",
-   "datetime_utc": "2026-11-21T19:52:18+00:00",
-   "lat": -1.27,
-   "lon": 100.28,
-   "mag": 4.2,
-   "depth_km": 55.0,
-   "wilayah": "Pusat gempa berada di laut 34 km Barat Pesisir Selatan",
-   "potensi": "",
-   "dirasakan": "II - III Kota Padang, II - III Pesisir Selatan, I - II Solok"
-  },
-  {
-   "waktu_wib": "16:42:11 WIB",
-   "tanggal": "21 Nov 2026",
-   "datetime_utc": "2026-11-21T09:42:11+00:00",
-   "lat": -7.88,
-   "lon": 127.51,
-   "mag": 7.2,
-   "depth_km": 125.0,
-   "wilayah": "Pusat gempa berada di laut 43 km barat laut Maluku Barat Daya",
-   "potensi": "",
-   "dirasakan": "IV Tiakur, III Saumlaki, III Waingapu, II-III Kupang, III Kab. Alor, IV Romang, IV Pulau Babar, II-III Kota Kupang, II-III Kab. Kupang, II-III Kab. Timur Tengah Utara, II-III Kab. Malaka, II-III Kab. Melu, II-III Kab. Lembata"
-  },
-  {
-   "waktu_wib": "09:37:18 WIB",
-   "tanggal": "21 Nov 2026",
-   "datetime_utc": "2026-11-21T02:37:18+00:00",
-   "lat": -8.14,
-   "lon": 120.46,
-   "mag": 4.0,
-   "depth_km": 5.0,
-   "wilayah": "Pusat gempa berada di laut 52 km utara Ruteng, Manggarai",
-   "potensi": "",
-   "dirasakan": "II - III Kab. Manggarai"
   }
  ]
 }

@@ -183,6 +183,42 @@
  ],
  "felt": [
   {
+   "waktu_wib": "05:18:01 WIB",
+   "tanggal": "01 Des 2026",
+   "datetime_utc": "2026-11-30T22:18:01+00:00",
+   "lat": -2.61,
+   "lon": 140.99,
+   "mag": 4.1,
+   "depth_km": 16.0,
+   "wilayah": "Pusat gempa berada di darat 33 timur Kota Jayapura",
+   "potensi": "",
+   "dirasakan": "II - III Kota Jayapura"
+  },
+  {
+   "waktu_wib": "19:28:04 WIB",
+   "tanggal": "30 Nov 2026",
+   "datetime_utc": "2026-11-30T12:28:04+00:00",
+   "lat": -5.34,
+   "lon": 104.59,
+   "mag": 4.1,
+   "depth_km": 4.0,
+   "wilayah": "Pusat gempa berada di darat 19 km barat laut Tanggamus",
+   "potensi": "",
+   "dirasakan": "II - III Tanggamus"
+  },
+  {
+   "waktu_wib": "11:59:30 WIB",
+   "tanggal": "30 Nov 2026",
+   "datetime_utc": "2026-11-30T04:59:30+00:00",
+   "lat": -8.56,
+   "lon": 116.06,
+   "mag": 3.2,
+   "depth_km": 11.0,
+   "wilayah": "Pusat gempa berada di darat 16 km barat laut Lombok Barat",
+   "potensi": "",
+   "dirasakan": "III Kota Mataram , III Kab. Lombok Barat, III Kab. Lombok Tengah, III Kab. Lombok Utara"
+  },
+  {
    "waktu_wib": "08:39:06 WIB",
    "tanggal": "30 Nov 2026",
    "datetime_utc": "2026-11-30T01:39:06+00:00",
@@ -325,42 +361,6 @@
    "wilayah": "Pusat gempa berada di laut 34 km utara Ransiki",
    "potensi": "",
    "dirasakan": "II-III Manokwari"
-  },
-  {
-   "waktu_wib": "20:28:30 WIB",
-   "tanggal": "25 Nov 2026",
-   "datetime_utc": "2026-11-25T13:28:30+00:00",
-   "lat": -8.36,
-   "lon": 120.52,
-   "mag": 3.5,
-   "depth_km": 5.0,
-   "wilayah": "Pusat gempa berada di darat 29 km Utara Ruteng, Manggarai",
-   "potensi": "",
-   "dirasakan": "II - III Kab. Manggarai"
-  },
-  {
-   "waktu_wib": "19:08:11 WIB",
-   "tanggal": "25 Nov 2026",
-   "datetime_utc": "2026-11-25T12:08:11+00:00",
-   "lat": -0.43,
-   "lon": 123.08,
-   "mag": 5.5,
-   "depth_km": 56.0,
-   "wilayah": "Pusat gempa berada di laut 56 km timur laut Pulau Puah",
-   "potensi": "",
-   "dirasakan": "III Luwuk, III Kota Gorontalo, III Kab. Gorontalo, III Bone Bolango, III Gorontalo Utara, III Pohuwato, III Minahasa Tenggara, III Boalemo"
-  },
-  {
-   "waktu_wib": "12:33:27 WIB",
-   "tanggal": "25 Nov 2026",
-   "datetime_utc": "2026-11-25T05:33:27+00:00",
-   "lat": -8.14,
-   "lon": 120.49,
-   "mag": 4.0,
-   "depth_km": 5.0,
-   "wilayah": "Pusat gempa berada di laut 53 km utara Ruteng-Manggarai",
-   "potensi": "",
-   "dirasakan": "II Kab. Manggarai"
   }
  ]
 }

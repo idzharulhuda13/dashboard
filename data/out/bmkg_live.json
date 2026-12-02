@@ -1,6 +1,18 @@
 {
  "latest": [
   {
+   "waktu_wib": "20:17:44 WIB",
+   "tanggal": "02 Des 2026",
+   "datetime_utc": "2026-12-02T13:17:44+00:00",
+   "lat": -0.76,
+   "lon": 99.71,
+   "mag": 5.5,
+   "depth_km": 55.0,
+   "wilayah": "49 km BaratDaya PARIAMAN-SUMBAR",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
    "waktu_wib": "22:18:57 WIB",
    "tanggal": "29 Nov 2026",
    "datetime_utc": "2026-11-29T15:18:57+00:00",
@@ -167,21 +179,33 @@
    "wilayah": "130 km BaratDaya MALUKUTENGGARA",
    "potensi": "Tidak berpotensi tsunami",
    "dirasakan": ""
-  },
-  {
-   "waktu_wib": "03:51:57 WIB",
-   "tanggal": "16 Nov 2026",
-   "datetime_utc": "2026-11-15T20:51:57+00:00",
-   "lat": -5.97,
-   "lon": 128.82,
-   "mag": 5.4,
-   "depth_km": 323.0,
-   "wilayah": "265 km Tenggara BURUSELATAN-MALUKU",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
   }
  ],
  "felt": [
+  {
+   "waktu_wib": "20:17:44 WIB",
+   "tanggal": "02 Des 2026",
+   "datetime_utc": "2026-12-02T13:17:44+00:00",
+   "lat": -0.76,
+   "lon": 99.71,
+   "mag": 5.5,
+   "depth_km": 55.0,
+   "wilayah": "Pusat gempa berada di laut 50 km barat Pariaman",
+   "potensi": "",
+   "dirasakan": "III Kota Padang, III Padang Panjang, III Bukittinggi, III Pasaman, III Bonjol, III Painan"
+  },
+  {
+   "waktu_wib": "04:46:19 WIB",
+   "tanggal": "02 Des 2026",
+   "datetime_utc": "2026-12-01T21:46:19+00:00",
+   "lat": -8.53,
+   "lon": 116.04,
+   "mag": 3.2,
+   "depth_km": 12.0,
+   "wilayah": "Pusat gempa berada di laut 20 km barat laut Lombok Barat",
+   "potensi": "",
+   "dirasakan": "III Kota Mataram , III Kab. Lombok Barat"
+  },
   {
    "waktu_wib": "05:18:01 WIB",
    "tanggal": "01 Des 2026",
@@ -337,30 +361,6 @@
    "wilayah": "Pusat gempa berada di darat 8 km barat laut Kota Jayapura",
    "potensi": "",
    "dirasakan": "III Kota Jayapura"
-  },
-  {
-   "waktu_wib": "09:39:21 WIB",
-   "tanggal": "27 Nov 2026",
-   "datetime_utc": "2026-11-27T02:39:21+00:00",
-   "lat": -7.79,
-   "lon": 120.49,
-   "mag": 4.3,
-   "depth_km": 21.0,
-   "wilayah": "Pusat gempa berada dilaut 92 km utara Ruteng-Manggarai",
-   "potensi": "",
-   "dirasakan": "II Manggarai"
-  },
-  {
-   "waktu_wib": "22:40:36 WIB",
-   "tanggal": "26 Nov 2026",
-   "datetime_utc": "2026-11-26T15:40:36+00:00",
-   "lat": -1.22,
-   "lon": 134.27,
-   "mag": 4.2,
-   "depth_km": 14.0,
-   "wilayah": "Pusat gempa berada di laut 34 km utara Ransiki",
-   "potensi": "",
-   "dirasakan": "II-III Manokwari"
   }
  ]
 }

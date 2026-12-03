@@ -1,6 +1,30 @@
 {
  "latest": [
   {
+   "waktu_wib": "18:32:10 WIB",
+   "tanggal": "03 Des 2026",
+   "datetime_utc": "2026-12-03T11:32:10+00:00",
+   "lat": -8.37,
+   "lon": 121.4,
+   "mag": 5.5,
+   "depth_km": 10.0,
+   "wilayah": "35 km TimurLaut MBAY-NAGEKEO-NTT",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
+   "waktu_wib": "03:07:16 WIB",
+   "tanggal": "03 Des 2026",
+   "datetime_utc": "2026-12-02T20:07:16+00:00",
+   "lat": 3.05,
+   "lon": 126.91,
+   "mag": 5.2,
+   "depth_km": 80.0,
+   "wilayah": "108 km Tenggara MELONGUANE-SULUT",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
    "waktu_wib": "20:17:44 WIB",
    "tanggal": "02 Des 2026",
    "datetime_utc": "2026-12-02T13:17:44+00:00",
@@ -155,33 +179,69 @@
    "wilayah": "49 km TimurLaut RUTENG-MANGGARAI-NTT",
    "potensi": "Tidak berpotensi tsunami",
    "dirasakan": ""
-  },
-  {
-   "waktu_wib": "10:24:03 WIB",
-   "tanggal": "18 Nov 2026",
-   "datetime_utc": "2026-11-18T03:24:03+00:00",
-   "lat": -2.83,
-   "lon": 136.73,
-   "mag": 5.3,
-   "depth_km": 56.0,
-   "wilayah": "75 km BaratLaut INTANJAYA-PAPUATENGAH",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
-  },
-  {
-   "waktu_wib": "04:11:20 WIB",
-   "tanggal": "17 Nov 2026",
-   "datetime_utc": "2026-11-16T21:11:20+00:00",
-   "lat": -6.03,
-   "lon": 131.62,
-   "mag": 7.1,
-   "depth_km": 115.0,
-   "wilayah": "130 km BaratDaya MALUKUTENGGARA",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
   }
  ],
  "felt": [
+  {
+   "waktu_wib": "19:03:16 WIB",
+   "tanggal": "03 Des 2026",
+   "datetime_utc": "2026-12-03T12:03:16+00:00",
+   "lat": -9.39,
+   "lon": 115.2,
+   "mag": 4.4,
+   "depth_km": 20.0,
+   "wilayah": "Pusat gempa berada di laut 66 km selatan Kuta Selatan",
+   "potensi": "",
+   "dirasakan": "II Kuta, II Denpasar"
+  },
+  {
+   "waktu_wib": "18:32:10 WIB",
+   "tanggal": "03 Des 2026",
+   "datetime_utc": "2026-12-03T11:32:10+00:00",
+   "lat": -8.37,
+   "lon": 121.4,
+   "mag": 5.5,
+   "depth_km": 10.0,
+   "wilayah": "Pusat gempa berada di laut 35 km Timur Laut Nagekeo",
+   "potensi": "",
+   "dirasakan": "IV Kab. Ende, IV Kab. Sikka, III-IV Kab. Manggarai Timur, III-IV kab. Ngada, II Kab. Sumba Timur, III-IV Kab. Manggarai"
+  },
+  {
+   "waktu_wib": "05:38:56 WIB",
+   "tanggal": "03 Des 2026",
+   "datetime_utc": "2026-12-02T22:38:56+00:00",
+   "lat": -8.22,
+   "lon": 120.83,
+   "mag": 4.1,
+   "depth_km": 10.0,
+   "wilayah": "Pusat gempa berada di laut 60 km Timur Laut RUTENG-MANGGARAI",
+   "potensi": "",
+   "dirasakan": "II-III Kab. Manggarai"
+  },
+  {
+   "waktu_wib": "03:20:38 WIB",
+   "tanggal": "03 Des 2026",
+   "datetime_utc": "2026-12-02T20:20:38+00:00",
+   "lat": -2.53,
+   "lon": 140.63,
+   "mag": 3.5,
+   "depth_km": 14.0,
+   "wilayah": "Pusat gempa berada di darat 8 km barat laut Kota Jayapura",
+   "potensi": "",
+   "dirasakan": "II - III Kota Jayapura, II - III Kab. Jayapura"
+  },
+  {
+   "waktu_wib": "02:44:45 WIB",
+   "tanggal": "03 Des 2026",
+   "datetime_utc": "2026-12-02T19:44:45+00:00",
+   "lat": -8.33,
+   "lon": 121.34,
+   "mag": 4.0,
+   "depth_km": 7.0,
+   "wilayah": "Pusat gempa berada di laut 39 km utara Mbay-Nagekeo",
+   "potensi": "",
+   "dirasakan": "II - III Kab. Nagekeo, II Manggarai"
+  },
   {
    "waktu_wib": "20:17:44 WIB",
    "tanggal": "02 Des 2026",
@@ -301,66 +361,6 @@
    "wilayah": "Pusat gempa berada di darat 35 km Utara Ruteng-Manggarai",
    "potensi": "",
    "dirasakan": "II - III Kab. Manggarai"
-  },
-  {
-   "waktu_wib": "15:30:40 WIB",
-   "tanggal": "28 Nov 2026",
-   "datetime_utc": "2026-11-28T08:30:40+00:00",
-   "lat": 5.03,
-   "lon": 94.5,
-   "mag": 4.6,
-   "depth_km": 11.0,
-   "wilayah": "Pusat gempa berada di laut 125 km barat Jantho-Aceh Besar",
-   "potensi": "",
-   "dirasakan": "II - III Banda Aceh, II - III Aceh Besar"
-  },
-  {
-   "waktu_wib": "02:28:05 WIB",
-   "tanggal": "28 Nov 2026",
-   "datetime_utc": "2026-11-27T19:28:05+00:00",
-   "lat": -2.06,
-   "lon": 120.62,
-   "mag": 4.3,
-   "depth_km": 4.0,
-   "wilayah": "Pusat gempa berada di darat 7 km barat Poso",
-   "potensi": "",
-   "dirasakan": "III Pendolo"
-  },
-  {
-   "waktu_wib": "10:59:44 WIB",
-   "tanggal": "27 Nov 2026",
-   "datetime_utc": "2026-11-27T03:59:44+00:00",
-   "lat": 4.74,
-   "lon": 96.74,
-   "mag": 2.6,
-   "depth_km": 3.0,
-   "wilayah": "Pusat gempa berada di darat 13 km barat Bener Meriah",
-   "potensi": "",
-   "dirasakan": "II - III Bener Meriah"
-  },
-  {
-   "waktu_wib": "10:56:37 WIB",
-   "tanggal": "27 Nov 2026",
-   "datetime_utc": "2026-11-27T03:56:37+00:00",
-   "lat": -8.55,
-   "lon": 116.04,
-   "mag": 3.1,
-   "depth_km": 10.0,
-   "wilayah": "Pusat gempa berada di laut 18 km barat laut Lombok Barat",
-   "potensi": "",
-   "dirasakan": "III Kota Mataram , III Kab. Lombok Barat"
-  },
-  {
-   "waktu_wib": "10:51:14 WIB",
-   "tanggal": "27 Nov 2026",
-   "datetime_utc": "2026-11-27T03:51:14+00:00",
-   "lat": -2.49,
-   "lon": 140.66,
-   "mag": 2.8,
-   "depth_km": 16.0,
-   "wilayah": "Pusat gempa berada di darat 8 km barat laut Kota Jayapura",
-   "potensi": "",
-   "dirasakan": "III Kota Jayapura"
   }
  ]
 }

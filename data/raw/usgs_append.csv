@@ -29,3 +29,5 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-11-29T01:30:50.463Z,2.734,126.851,35,5.4,mb,67,79,4.489,1.41,us,us6000ue8i,2026-11-29T03:36:33.221Z,"170 km NW of Tobelo, Indonesia",earthquake,9.64,1.896,0.077,57,reviewed,us,us
 2026-12-02T13:17:48.163Z,-0.6007,99.9295,111.281,5,mww,84,56,4.584,0.89,us,us6000uf1n,2026-12-02T13:33:24.040Z,"21 km W of Pariaman, Indonesia",earthquake,9.64,6.303,0.098,10,reviewed,us,us
 2026-12-02T15:59:37.071Z,2.9102,127.0155,35,5.2,mb,63,73,10.707,1.27,us,us6000uf3p,2026-12-02T16:16:21.040Z,"171 km NW of Tobelo, Indonesia",earthquake,9.16,1.897,0.061,88,reviewed,us,us
+2026-12-02T20:07:10.219Z,2.9808,126.8108,10,5.4,mb,74,39,10.622,0.81,us,us6000uf62,2026-12-03T20:14:59.333Z,"192 km NW of Tobelo, Indonesia",earthquake,9.6,1.842,0.053,122,reviewed,us,us
+2026-12-03T11:32:08.646Z,-8.3127,121.4202,10,5.3,mb,55,45,3.673,1.17,us,us6000ufaj,2026-12-03T11:49:12.040Z,"64 km NNW of Ende, Indonesia",earthquake,8.77,1.857,0.073,63,reviewed,us,us

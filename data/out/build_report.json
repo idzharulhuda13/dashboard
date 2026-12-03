@@ -1,11 +1,11 @@
 {
- "raw_events": 12719,
- "kept_events": 10546,
+ "raw_events": 12721,
+ "kept_events": 10548,
  "dropped_outside_indonesia": 2173,
  "accounting_ok": true,
  "rows_by_file": {
   "usgs_idn_m5plus_1976_2026.csv": 12689,
-  "usgs_append.csv": 30
+  "usgs_append.csv": 32
  },
  "dropped_breakdown": {
   "Philippines": 1232,
@@ -21,7 +21,7 @@
   "Brunei": 1
  },
  "kept_breakdown": {
-  "Indonesia": 10203,
+  "Indonesia": 10205,
   "Banda Sea": 298,
   "Molucca Sea": 30,
   "Flores Sea": 4,
@@ -33,6 +33,6 @@
   "Arafura Sea": 1
  },
  "first_event": "1976-01-04T03:56:55Z",
- "last_event": "2026-12-02T15:59:37Z",
+ "last_event": "2026-12-03T11:32:08Z",
  "provinces": 38
 }

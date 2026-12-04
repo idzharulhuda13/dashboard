@@ -183,6 +183,54 @@
  ],
  "felt": [
   {
+   "waktu_wib": "17:07:59 WIB",
+   "tanggal": "04 Des 2026",
+   "datetime_utc": "2026-12-04T10:07:59+00:00",
+   "lat": -4.32,
+   "lon": 101.96,
+   "mag": 4.4,
+   "depth_km": 25.0,
+   "wilayah": "Pusat gempa berada di laut 73 km barat Seluma",
+   "potensi": "",
+   "dirasakan": "II - III Kota Bengkulu"
+  },
+  {
+   "waktu_wib": "17:00:59 WIB",
+   "tanggal": "04 Des 2026",
+   "datetime_utc": "2026-12-04T10:00:59+00:00",
+   "lat": -8.17,
+   "lon": 120.49,
+   "mag": 4.1,
+   "depth_km": 5.0,
+   "wilayah": "Pusat gempa berada di laut 49 km utara Ruteng, Manggarai",
+   "potensi": "",
+   "dirasakan": "II-III Kab. Manggarai"
+  },
+  {
+   "waktu_wib": "09:18:12 WIB",
+   "tanggal": "04 Des 2026",
+   "datetime_utc": "2026-12-04T02:18:12+00:00",
+   "lat": -8.52,
+   "lon": 116.06,
+   "mag": 3.0,
+   "depth_km": 14.0,
+   "wilayah": "Pusat gempa berada di laut 20 km barat laut Lombok Barat",
+   "potensi": "",
+   "dirasakan": "III Mataram, II - III Kab. Lombok Barat"
+  },
+  {
+   "waktu_wib": "08:32:59 WIB",
+   "tanggal": "04 Des 2026",
+   "datetime_utc": "2026-12-04T01:32:59+00:00",
+   "lat": -8.54,
+   "lon": 116.04,
+   "mag": 3.2,
+   "depth_km": 11.0,
+   "wilayah": "Pusat gempa berada di laut 19 km barat laut Lombok Barat",
+   "potensi": "",
+   "dirasakan": "III Mataram, II - III Kab. Lombok Barat, II - III Kab. Lombok Tengah"
+  },
+  {
    "waktu_wib": "19:03:16 WIB",
    "tanggal": "03 Des 2026",
    "datetime_utc": "2026-12-03T12:03:16+00:00",
@@ -313,54 +361,6 @@
    "wilayah": "Pusat gempa berada di laut 98 km tenggara Sumbawa Barat",
    "potensi": "",
    "dirasakan": "II - III Kab. Sumbawa Barat, II - III Kab. Sumbawa"
-  },
-  {
-   "waktu_wib": "02:39:46 WIB",
-   "tanggal": "30 Nov 2026",
-   "datetime_utc": "2026-11-29T19:39:46+00:00",
-   "lat": -8.29,
-   "lon": 120.58,
-   "mag": 4.4,
-   "depth_km": 7.0,
-   "wilayah": "Pusat gempa berada di laut 38 km utara Ruteng, Manggarai",
-   "potensi": "",
-   "dirasakan": "II Kab. Manggarai"
-  },
-  {
-   "waktu_wib": "00:37:51 WIB",
-   "tanggal": "30 Nov 2026",
-   "datetime_utc": "2026-11-29T17:37:51+00:00",
-   "lat": -8.19,
-   "lon": 121.35,
-   "mag": 3.5,
-   "depth_km": 5.0,
-   "wilayah": "Pusat gempa berada di laut 54 km utara Mbay, Nagekeo",
-   "potensi": "",
-   "dirasakan": "II Kab. Manggarai"
-  },
-  {
-   "waktu_wib": "21:33:41 WIB",
-   "tanggal": "29 Nov 2026",
-   "datetime_utc": "2026-11-29T14:33:41+00:00",
-   "lat": -8.55,
-   "lon": 116.04,
-   "mag": 3.0,
-   "depth_km": 12.0,
-   "wilayah": "Pusat gempa berada di darat 18 km barat laut Lombok Barat",
-   "potensi": "",
-   "dirasakan": "III Kota Mataram"
-  },
-  {
-   "waktu_wib": "21:14:12 WIB",
-   "tanggal": "29 Nov 2026",
-   "datetime_utc": "2026-11-29T14:14:12+00:00",
-   "lat": -8.31,
-   "lon": 120.54,
-   "mag": 3.6,
-   "depth_km": 3.0,
-   "wilayah": "Pusat gempa berada di darat 35 km Utara Ruteng-Manggarai",
-   "potensi": "",
-   "dirasakan": "II - III Kab. Manggarai"
   }
  ]
 }

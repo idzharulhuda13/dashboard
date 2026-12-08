@@ -1,6 +1,30 @@
 {
  "latest": [
   {
+   "waktu_wib": "12:56:01 WIB",
+   "tanggal": "08 Des 2026",
+   "datetime_utc": "2026-12-08T05:56:01+00:00",
+   "lat": -7.62,
+   "lon": 128.15,
+   "mag": 5.4,
+   "depth_km": 150.0,
+   "wilayah": "71 km TimurLaut MALUKUBRTDAYA",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
+   "waktu_wib": "08:03:46 WIB",
+   "tanggal": "08 Des 2026",
+   "datetime_utc": "2026-12-08T01:03:46+00:00",
+   "lat": -8.26,
+   "lon": 116.69,
+   "mag": 5.3,
+   "depth_km": 10.0,
+   "wilayah": "31 km BaratLaut PULAUPANJANG-NTB",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
    "waktu_wib": "00:33:58 WIB",
    "tanggal": "07 Des 2026",
    "datetime_utc": "2026-12-06T17:33:58+00:00",
@@ -155,33 +179,57 @@
    "wilayah": "98 km BaratDaya MELONGUANE-SULUT",
    "potensi": "Tidak berpotensi tsunami",
    "dirasakan": ""
-  },
-  {
-   "waktu_wib": "16:42:11 WIB",
-   "tanggal": "21 Nov 2026",
-   "datetime_utc": "2026-11-21T09:42:11+00:00",
-   "lat": -7.88,
-   "lon": 127.51,
-   "mag": 7.2,
-   "depth_km": 125.0,
-   "wilayah": "43 km BaratLaut MALUKUBRTDAYA",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
-  },
-  {
-   "waktu_wib": "20:09:01 WIB",
-   "tanggal": "20 Nov 2026",
-   "datetime_utc": "2026-11-20T13:09:01+00:00",
-   "lat": 5.38,
-   "lon": 125.21,
-   "mag": 5.2,
-   "depth_km": 10.0,
-   "wilayah": "199 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
   }
  ],
  "felt": [
+  {
+   "waktu_wib": "11:06:51 WIB",
+   "tanggal": "08 Des 2026",
+   "datetime_utc": "2026-12-08T04:06:51+00:00",
+   "lat": -8.32,
+   "lon": 116.69,
+   "mag": 3.7,
+   "depth_km": 11.0,
+   "wilayah": "Pusat gempa berada di laut 27 km barat laut Pulau Panjang",
+   "potensi": "",
+   "dirasakan": "III Lombok Timur"
+  },
+  {
+   "waktu_wib": "08:03:46 WIB",
+   "tanggal": "08 Des 2026",
+   "datetime_utc": "2026-12-08T01:03:46+00:00",
+   "lat": -8.26,
+   "lon": 116.69,
+   "mag": 5.3,
+   "depth_km": 10.0,
+   "wilayah": "Pusat gempa berada di laut 31 km barat laut Pulau Panjang",
+   "potensi": "",
+   "dirasakan": "III Kab. Lombok Utara, III Kab. Lombok Timur, III Kota Mataram, III Kab. Lombok Barat, III Kab. Sumbawa Barat, III Kab. Sumbawa, II-III Kab. Lombok Tengah, II-III Bima"
+  },
+  {
+   "waktu_wib": "21:51:13 WIB",
+   "tanggal": "07 Des 2026",
+   "datetime_utc": "2026-12-07T14:51:13+00:00",
+   "lat": -8.22,
+   "lon": 120.61,
+   "mag": 4.5,
+   "depth_km": 7.0,
+   "wilayah": "Pusat gempa berada di laut 47 km utara Ruteng, Manggarai",
+   "potensi": "",
+   "dirasakan": "III Kab. Manggarai"
+  },
+  {
+   "waktu_wib": "14:10:25 WIB",
+   "tanggal": "07 Des 2026",
+   "datetime_utc": "2026-12-07T07:10:25+00:00",
+   "lat": -0.16,
+   "lon": 123.12,
+   "mag": 4.7,
+   "depth_km": 95.0,
+   "wilayah": "Pusat gempa berada di 77 km Selatan Bone Bolango",
+   "potensi": "",
+   "dirasakan": "II Kota Gorontalo, II Bone Bolango"
+  },
   {
    "waktu_wib": "07:49:06 WIB",
    "tanggal": "07 Des 2026",
@@ -313,54 +361,6 @@
    "wilayah": "Pusat gempa berada di darat 8 km barat laut Kota Jayapura",
    "potensi": "",
    "dirasakan": "II - III Kota Jayapura, II - III Kab. Jayapura"
-  },
-  {
-   "waktu_wib": "02:44:45 WIB",
-   "tanggal": "03 Des 2026",
-   "datetime_utc": "2026-12-02T19:44:45+00:00",
-   "lat": -8.33,
-   "lon": 121.34,
-   "mag": 4.0,
-   "depth_km": 7.0,
-   "wilayah": "Pusat gempa berada di laut 39 km utara Mbay-Nagekeo",
-   "potensi": "",
-   "dirasakan": "II - III Kab. Nagekeo, II Manggarai"
-  },
-  {
-   "waktu_wib": "20:17:44 WIB",
-   "tanggal": "02 Des 2026",
-   "datetime_utc": "2026-12-02T13:17:44+00:00",
-   "lat": -0.76,
-   "lon": 99.71,
-   "mag": 5.5,
-   "depth_km": 55.0,
-   "wilayah": "Pusat gempa berada di laut 50 km barat Pariaman",
-   "potensi": "",
-   "dirasakan": "III Kota Padang, III Padang Panjang, III Bukittinggi, III Pasaman, III Bonjol, III Painan"
-  },
-  {
-   "waktu_wib": "04:46:19 WIB",
-   "tanggal": "02 Des 2026",
-   "datetime_utc": "2026-12-01T21:46:19+00:00",
-   "lat": -8.53,
-   "lon": 116.04,
-   "mag": 3.2,
-   "depth_km": 12.0,
-   "wilayah": "Pusat gempa berada di laut 20 km barat laut Lombok Barat",
-   "potensi": "",
-   "dirasakan": "III Kota Mataram , III Kab. Lombok Barat"
-  },
-  {
-   "waktu_wib": "05:18:01 WIB",
-   "tanggal": "01 Des 2026",
-   "datetime_utc": "2026-11-30T22:18:01+00:00",
-   "lat": -2.61,
-   "lon": 140.99,
-   "mag": 4.1,
-   "depth_km": 16.0,
-   "wilayah": "Pusat gempa berada di darat 33 timur Kota Jayapura",
-   "potensi": "",
-   "dirasakan": "II - III Kota Jayapura"
   }
  ]
 }

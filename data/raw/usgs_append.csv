@@ -33,3 +33,4 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-03T11:32:08.646Z,-8.3127,121.4202,10,5.3,mb,55,45,3.673,1.17,us,us6000ufaj,2026-12-03T11:49:12.040Z,"64 km NNW of Ende, Indonesia",earthquake,8.77,1.857,0.073,63,reviewed,us,us
 2026-12-06T06:03:19.431Z,-6.1264,113.084,588.668,5.6,mww,77,59,6.726,0.87,us,us6000ug1q,2026-12-06T08:11:47.236Z,"108 km NNE of Bangkalan, Indonesia",earthquake,9.09,4.972,0.08,15,reviewed,us,us
 2026-12-06T17:33:57.347Z,-10.3308,122.7149,55.58,5.2,mb,116,55,6.044,0.86,us,us6000ug4r,2026-12-06T23:15:34.040Z,"57 km NW of Baa, Indonesia",earthquake,9.47,5.651,0.056,104,reviewed,us,us
+2026-12-08T01:03:45.602Z,-8.3377,116.7154,10,5,mww,60,61,4.47,0.75,us,us6000ugww,2026-12-08T01:18:56.040Z,"18 km NNE of Labuan Lombok, Indonesia",earthquake,10.15,1.858,0.11,8,reviewed,us,us

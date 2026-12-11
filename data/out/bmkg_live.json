@@ -183,6 +183,30 @@
  ],
  "felt": [
   {
+   "waktu_wib": "15:26:07 WIB",
+   "tanggal": "11 Des 2026",
+   "datetime_utc": "2026-12-11T08:26:07+00:00",
+   "lat": 4.72,
+   "lon": 96.8,
+   "mag": 3.8,
+   "depth_km": 3.0,
+   "wilayah": "Pusat gempa berada di darat 7 km barat Bener Meriah",
+   "potensi": "",
+   "dirasakan": "III-IV Bener Meriah, III-IV Aceh Tengah"
+  },
+  {
+   "waktu_wib": "18:55:11 WIB",
+   "tanggal": "10 Des 2026",
+   "datetime_utc": "2026-12-10T11:55:11+00:00",
+   "lat": -5.35,
+   "lon": 104.65,
+   "mag": 3.5,
+   "depth_km": 2.0,
+   "wilayah": "Pusat gempa berada di darat 15 km Utara Tanggamus",
+   "potensi": "",
+   "dirasakan": "III Tanggamus"
+  },
+  {
    "waktu_wib": "17:53:29 WIB",
    "tanggal": "10 Des 2026",
    "datetime_utc": "2026-12-10T10:53:29+00:00",
@@ -337,30 +361,6 @@
    "wilayah": "Pusat gempa berada di laut 89 km timur laut Bangkalan",
    "potensi": "",
    "dirasakan": "III Kab. Badung, II Kota Denpasar"
-  },
-  {
-   "waktu_wib": "18:50:26 WIB",
-   "tanggal": "05 Des 2026",
-   "datetime_utc": "2026-12-05T11:50:26+00:00",
-   "lat": -8.07,
-   "lon": 120.67,
-   "mag": 3.9,
-   "depth_km": 3.0,
-   "wilayah": "Pusat gempa berada di laut 65 km utara Ruteng-Manggarai",
-   "potensi": "",
-   "dirasakan": "II Kab. Manggarai"
-  },
-  {
-   "waktu_wib": "17:07:59 WIB",
-   "tanggal": "04 Des 2026",
-   "datetime_utc": "2026-12-04T10:07:59+00:00",
-   "lat": -4.32,
-   "lon": 101.96,
-   "mag": 4.4,
-   "depth_km": 25.0,
-   "wilayah": "Pusat gempa berada di laut 73 km barat Seluma",
-   "potensi": "",
-   "dirasakan": "II - III Kota Bengkulu, I-II Bengkulu Utara"
   }
  ]
 }

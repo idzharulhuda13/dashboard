@@ -35,3 +35,4 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-06T17:33:57.347Z,-10.3308,122.7149,55.58,5.2,mb,116,55,6.044,0.86,us,us6000ug4r,2026-12-06T23:15:34.040Z,"57 km NW of Baa, Indonesia",earthquake,9.47,5.651,0.056,104,reviewed,us,us
 2026-12-08T01:03:45.602Z,-8.3377,116.7154,10,5,mww,60,61,4.47,0.75,us,us6000ugww,2026-12-08T01:18:56.040Z,"18 km NNE of Labuan Lombok, Indonesia",earthquake,10.15,1.858,0.11,8,reviewed,us,us
 2026-12-09T18:01:23.179Z,-8.5909,111.4983,64.449,5,mb,91,66,6.019,0.71,us,us6000uhb3,2026-12-09T18:22:17.040Z,"61 km SSW of Trenggalek, Indonesia",earthquake,9.42,5.433,0.063,82,reviewed,us,us
+2026-12-10T16:22:13.584Z,-7.9559,130.2902,10,5.1,mb,48,123,4.927,0.91,us,us6000uhhj,2026-12-10T16:41:04.040Z,"Pulau Pulau Tanimbar, Indonesia",earthquake,12.69,1.889,0.077,66,reviewed,us,us

@@ -1,6 +1,42 @@
 {
  "latest": [
   {
+   "waktu_wib": "18:20:37 WIB",
+   "tanggal": "12 Des 2026",
+   "datetime_utc": "2026-12-12T11:20:37+00:00",
+   "lat": 3.0,
+   "lon": 126.81,
+   "mag": 5.4,
+   "depth_km": 10.0,
+   "wilayah": "111 km Tenggara MELONGUANE-SULUT",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
+   "waktu_wib": "16:27:48 WIB",
+   "tanggal": "12 Des 2026",
+   "datetime_utc": "2026-12-12T09:27:48+00:00",
+   "lat": 5.42,
+   "lon": 125.7,
+   "mag": 5.5,
+   "depth_km": 178.0,
+   "wilayah": "169 km BaratLaut PULAUKARATUNG-SULUT",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
+   "waktu_wib": "23:24:55 WIB",
+   "tanggal": "11 Des 2026",
+   "datetime_utc": "2026-12-11T16:24:55+00:00",
+   "lat": 4.36,
+   "lon": 125.86,
+   "mag": 5.3,
+   "depth_km": 43.0,
+   "wilayah": "92 km TimurLaut TAHUNA-KEP.SANGIHE-SULUT",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
    "waktu_wib": "01:01:21 WIB",
    "tanggal": "10 Des 2026",
    "datetime_utc": "2026-12-09T18:01:21+00:00",
@@ -143,45 +179,21 @@
    "wilayah": "111 km Tenggara MELONGUANE-SULUT",
    "potensi": "Tidak berpotensi tsunami",
    "dirasakan": ""
-  },
-  {
-   "waktu_wib": "04:03:26 WIB",
-   "tanggal": "29 Nov 2026",
-   "datetime_utc": "2026-11-28T21:03:26+00:00",
-   "lat": 2.98,
-   "lon": 126.81,
-   "mag": 5.1,
-   "depth_km": 10.0,
-   "wilayah": "114 km Tenggara MELONGUANE-SULUT",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
-  },
-  {
-   "waktu_wib": "16:08:39 WIB",
-   "tanggal": "26 Nov 2026",
-   "datetime_utc": "2026-11-26T09:08:39+00:00",
-   "lat": -10.79,
-   "lon": 117.26,
-   "mag": 5.6,
-   "depth_km": 10.0,
-   "wilayah": "230 km Tenggara SUMBAWABARAT-NTB",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
-  },
-  {
-   "waktu_wib": "19:08:11 WIB",
-   "tanggal": "25 Nov 2026",
-   "datetime_utc": "2026-11-25T12:08:11+00:00",
-   "lat": -0.43,
-   "lon": 123.08,
-   "mag": 5.5,
-   "depth_km": 56.0,
-   "wilayah": "56 km TimurLaut PULAUPUAH-SULTENG",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
   }
  ],
  "felt": [
+  {
+   "waktu_wib": "09:05:55 WIB",
+   "tanggal": "12 Des 2026",
+   "datetime_utc": "2026-12-12T02:05:55+00:00",
+   "lat": -8.18,
+   "lon": 118.47,
+   "mag": 3.8,
+   "depth_km": 10.0,
+   "wilayah": "Pusat gempa berada di laut 39 km utara Dompu",
+   "potensi": "",
+   "dirasakan": "III Bima"
+  },
   {
    "waktu_wib": "15:26:07 WIB",
    "tanggal": "11 Des 2026",
@@ -349,18 +361,6 @@
    "wilayah": "Pusat gempa berada di laut 21 km Barat Daya PulauNumfor",
    "potensi": "",
    "dirasakan": "II Kab. Biak Numfor"
-  },
-  {
-   "waktu_wib": "13:03:18 WIB",
-   "tanggal": "06 Des 2026",
-   "datetime_utc": "2026-12-06T06:03:18+00:00",
-   "lat": -6.25,
-   "lon": 113.07,
-   "mag": 5.1,
-   "depth_km": 595.0,
-   "wilayah": "Pusat gempa berada di laut 89 km timur laut Bangkalan",
-   "potensi": "",
-   "dirasakan": "III Kab. Badung, II Kota Denpasar"
   }
  ]
 }

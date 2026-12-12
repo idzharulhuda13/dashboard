@@ -36,3 +36,5 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-08T01:03:45.602Z,-8.3377,116.7154,10,5,mww,60,61,4.47,0.75,us,us6000ugww,2026-12-08T01:18:56.040Z,"18 km NNE of Labuan Lombok, Indonesia",earthquake,10.15,1.858,0.11,8,reviewed,us,us
 2026-12-09T18:01:23.179Z,-8.5909,111.4983,64.449,5,mb,91,66,6.019,0.71,us,us6000uhb3,2026-12-09T18:22:17.040Z,"61 km SSW of Trenggalek, Indonesia",earthquake,9.42,5.433,0.063,82,reviewed,us,us
 2026-12-10T16:22:13.584Z,-7.9559,130.2902,10,5.1,mb,48,123,4.927,0.91,us,us6000uhhj,2026-12-10T16:41:04.040Z,"Pulau Pulau Tanimbar, Indonesia",earthquake,12.69,1.889,0.077,66,reviewed,us,us
+2026-12-12T01:20:31.651Z,2.7403,126.7571,35,5,mb,47,103,14.534,0.91,us,us7000u5s0,2026-12-12T01:38:23.040Z,"178 km NW of Tobelo, Indonesia",earthquake,12.25,1.938,0.073,60,reviewed,us,us
+2026-12-12T11:20:40.920Z,2.803,126.5693,51.345,5.4,mb,86,69,4.351,0.8,us,us7000u5ua,2026-12-12T11:44:10.474Z,"199 km NW of Tobelo, Indonesia",earthquake,9.24,6.686,0.051,130,reviewed,us,us

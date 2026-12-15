@@ -183,6 +183,30 @@
  ],
  "felt": [
   {
+   "waktu_wib": "18:51:58 WIB",
+   "tanggal": "15 Des 2026",
+   "datetime_utc": "2026-12-15T11:51:58+00:00",
+   "lat": -0.95,
+   "lon": 120.34,
+   "mag": 3.0,
+   "depth_km": 5.0,
+   "wilayah": "Pusat gempa berada di laut 68 km Barat Laut Poso",
+   "potensi": "",
+   "dirasakan": "II-III Parigi"
+  },
+  {
+   "waktu_wib": "18:17:09 WIB",
+   "tanggal": "15 Des 2026",
+   "datetime_utc": "2026-12-15T11:17:09+00:00",
+   "lat": -0.96,
+   "lon": 120.33,
+   "mag": 3.2,
+   "depth_km": 11.0,
+   "wilayah": "Pusat gempa berada di darat 67 km barat laut Poso",
+   "potensi": "",
+   "dirasakan": "II-III Parigi"
+  },
+  {
    "waktu_wib": "09:05:55 WIB",
    "tanggal": "12 Des 2026",
    "datetime_utc": "2026-12-12T02:05:55+00:00",
@@ -337,30 +361,6 @@
    "wilayah": "Pusat gempa berada di laut 47 km utara Ruteng, Manggarai",
    "potensi": "",
    "dirasakan": "III Kab. Manggarai"
-  },
-  {
-   "waktu_wib": "14:10:25 WIB",
-   "tanggal": "07 Des 2026",
-   "datetime_utc": "2026-12-07T07:10:25+00:00",
-   "lat": -0.16,
-   "lon": 123.12,
-   "mag": 4.7,
-   "depth_km": 95.0,
-   "wilayah": "Pusat gempa berada di 77 km Selatan Bone Bolango",
-   "potensi": "",
-   "dirasakan": "II Kota Gorontalo, II Bone Bolango"
-  },
-  {
-   "waktu_wib": "07:49:06 WIB",
-   "tanggal": "07 Des 2026",
-   "datetime_utc": "2026-12-07T00:49:06+00:00",
-   "lat": -1.05,
-   "lon": 134.64,
-   "mag": 4.3,
-   "depth_km": 11.0,
-   "wilayah": "Pusat gempa berada di laut 21 km Barat Daya PulauNumfor",
-   "potensi": "",
-   "dirasakan": "II Kab. Biak Numfor"
   }
  ]
 }

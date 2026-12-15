@@ -1,13 +1,13 @@
 {
  "meta": {
   "index": "IHSG (Jakarta Composite Index)",
-  "as_of": "2026-12-14",
-  "as_of_formatted": "14 Desember 2026",
+  "as_of": "2026-12-15",
+  "as_of_formatted": "15 Desember 2026",
   "first_session": "2026-01-02",
-  "sessions": 229,
+  "sessions": 230,
   "source": "Refinitiv via Datawrapper 5srr7 (2 Jan - 19 Okt 2026); sesi setelahnya dari job harian (TradingView IDX:COMPOSITE)",
   "source_sha256": "01996d7d0532d28944a1f7fb17f54692db99e4db3916892aecf73f150caee260",
-  "appended_sessions": 40,
+  "appended_sessions": 41,
   "scope_note": "IHSG harian, harga penutupan. Bukan MSCI Indonesia Index.",
   "method_note": "return harian = close/close sebelumnya; return bulanan = close terakhir bulan lawan close terakhir bulan sebelumnya; Januari diukur dari sesi pertama 2 Jan 2026.",
   "days_peak_to_trough": 188
@@ -28,14 +28,14 @@
    "d": "12"
   },
   "last_value": {
-   "r": 5170.501,
-   "d": "5.170,50"
+   "r": 5120.503,
+   "d": "5.120,50"
   },
   "last_date": {
-   "d": "2026-12-14"
+   "d": "2026-12-15"
   },
   "last_date_long": {
-   "d": "14 Desember 2026"
+   "d": "15 Desember 2026"
   },
   "trough_value": {
    "r": 4904.287,
@@ -45,36 +45,36 @@
    "d": "3 November 2026"
   },
   "drawdown_pct": {
-   "r": -43.397144952762545,
-   "d": "-43,40%"
+   "r": -43.94448640896801,
+   "d": "-43,94%"
   },
   "drawdown_abs": {
-   "r": 43.397144952762545,
-   "d": "43,40%"
+   "r": 43.94448640896801,
+   "d": "43,94%"
   },
   "trough_drawdown_pct": {
    "r": -46.31146069383778,
    "d": "-46,31%"
   },
   "since_trough_pct": {
-   "r": 5.428189663451577,
-   "d": "5,43%"
+   "r": 4.4087142534684265,
+   "d": "4,41%"
   },
   "ytd_pct": {
-   "r": -40.89594212798801,
-   "d": "-40,90%"
+   "r": -41.467469855278814,
+   "d": "-41,47%"
   },
   "need_recover_pct": {
-   "r": 76.66953357131156,
-   "d": "76,67%"
+   "r": 78.39458350087875,
+   "d": "78,39%"
   },
   "sessions": {
-   "r": 229,
-   "d": "229"
+   "r": 230,
+   "d": "230"
   },
   "sessions_with_change": {
-   "r": 228,
-   "d": "228"
+   "r": 229,
+   "d": "229"
   },
   "source_primary_until": {
    "d": "16 Oktober 2026"
@@ -86,12 +86,12 @@
    "d": "01996d7d0532d289"
   },
   "down_days": {
-   "r": 126,
-   "d": "126"
+   "r": 127,
+   "d": "127"
   },
   "down_days_pct": {
-   "r": 55.26315789473685,
-   "d": "55,26%"
+   "r": 55.45851528384279,
+   "d": "55,46%"
   },
   "up_days": {
    "r": 102,
@@ -116,16 +116,16 @@
    "d": "Desember 2026"
   },
   "cur_ret_pct": {
-   "r": -4.148751913363302,
-   "d": "-4,15%"
+   "r": -5.075619677596544,
+   "d": "-5,08%"
   },
   "cur_abs_pct": {
-   "r": 4.148751913363302,
-   "d": "4,15%"
+   "r": 5.075619677596544,
+   "d": "5,08%"
   },
   "cur_sessions": {
-   "r": 10,
-   "d": "10"
+   "r": 11,
+   "d": "11"
   },
   "worst_day_ret": {
    "r": -11.574018806981169,
@@ -146,12 +146,12 @@
    "d": "9 Juni"
   },
   "last_day_ret": {
-   "r": -0.46181627070222,
-   "d": "-0,46%"
+   "r": -0.9669855977206154,
+   "d": "-0,97%"
   },
   "last_day_ret_plain": {
-   "r": -0.46181627070222,
-   "d": "-0,46%"
+   "r": -0.9669855977206154,
+   "d": "-0,97%"
   }
  },
  "series": [
@@ -1070,6 +1070,10 @@
   {
    "date": "2026-12-14",
    "close": 5170.501
+  },
+  {
+   "date": "2026-12-15",
+   "close": 5120.503
   }
  ],
  "monthly": [
@@ -1198,10 +1202,10 @@
    "month": "2026-12",
    "label": "Des",
    "label_long": "Desember 2026",
-   "sessions": 10,
+   "sessions": 11,
    "open_ref": 5476.179,
-   "end": 5170.501,
-   "ret": -4.148751913363302,
+   "end": 5120.503,
+   "ret": -5.075619677596544,
    "base": 5394.297,
    "base_label": "bulan sebelumnya"
   }

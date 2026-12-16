@@ -183,6 +183,18 @@
  ],
  "felt": [
   {
+   "waktu_wib": "07:47:27 WIB",
+   "tanggal": "16 Des 2026",
+   "datetime_utc": "2026-12-16T00:47:27+00:00",
+   "lat": -8.33,
+   "lon": 120.39,
+   "mag": 3.8,
+   "depth_km": 9.0,
+   "wilayah": "Pusat gempa berada di laut 33 km utara Ruteng Manggarai NTT",
+   "potensi": "",
+   "dirasakan": "III Kab. Manggarai"
+  },
+  {
    "waktu_wib": "18:51:58 WIB",
    "tanggal": "15 Des 2026",
    "datetime_utc": "2026-12-15T11:51:58+00:00",
@@ -349,18 +361,6 @@
    "wilayah": "Pusat gempa berada di laut 31 km barat laut Pulau Panjang",
    "potensi": "",
    "dirasakan": "III Kab. Lombok Utara, III Kab. Lombok Timur, III Kota Mataram, III Kab. Lombok Barat, III Kab. Sumbawa Barat, III Kab. Sumbawa, II-III Kab. Lombok Tengah, II-III Bima"
-  },
-  {
-   "waktu_wib": "21:51:13 WIB",
-   "tanggal": "07 Des 2026",
-   "datetime_utc": "2026-12-07T14:51:13+00:00",
-   "lat": -8.22,
-   "lon": 120.61,
-   "mag": 4.5,
-   "depth_km": 7.0,
-   "wilayah": "Pusat gempa berada di laut 47 km utara Ruteng, Manggarai",
-   "potensi": "",
-   "dirasakan": "III Kab. Manggarai"
   }
  ]
 }

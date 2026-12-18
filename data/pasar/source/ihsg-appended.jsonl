@@ -41,3 +41,4 @@
 {"date": "2026-12-15", "close": 5120.503, "source": "tradingview:IDX:COMPOSITE", "prev_close": 5170.501, "method": "close - change_abs", "change_pct": -0.9669855977206173, "fetched_at": "2026-12-15T16:21:03+07:00"}
 {"date": "2026-12-16", "close": 5076.005, "source": "tradingview:IDX:COMPOSITE", "prev_close": 5120.503, "method": "close - change_abs", "change_pct": -0.8690161884486659, "fetched_at": "2026-12-16T16:20:23+07:00"}
 {"date": "2026-12-17", "close": 5061.281, "source": "tradingview:IDX:COMPOSITE", "prev_close": 5076.005, "method": "close - change_abs", "change_pct": -0.29007063625824164, "fetched_at": "2026-12-17T16:20:43+07:00"}
+{"date": "2026-12-18", "close": 5191.499, "source": "tradingview:IDX:COMPOSITE", "prev_close": 5061.281, "method": "close - change_abs", "change_pct": 2.5728269187187958, "fetched_at": "2026-12-18T16:20:55+07:00"}

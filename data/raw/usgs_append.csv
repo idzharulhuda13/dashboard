@@ -40,3 +40,4 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-12T11:20:40.920Z,2.803,126.5693,51.345,5.4,mb,86,69,4.351,0.8,us,us7000u5ua,2026-12-12T11:44:10.474Z,"199 km NW of Tobelo, Indonesia",earthquake,9.24,6.686,0.051,130,reviewed,us,us
 2026-12-17T14:36:57.427Z,-7.8869,120.3596,13.121,5.1,mb,79,65,2.917,0.76,us,us7000u6t1,2026-12-17T15:11:52.040Z,"80 km N of Ruteng, Indonesia",earthquake,9.25,3.305,0.076,56,reviewed,us,us
 2026-12-18T07:06:48.168Z,-9.4871,121.3981,104.467,5.9,mww,89,36,4.735,1.01,us,us7000u6yx,2026-12-18T09:52:28.140Z,"76 km SSW of Ende, Indonesia",earthquake,9.3,5.914,0.055,32,reviewed,us,us
+2026-12-19T06:03:01.622Z,-5.059,130.4188,10,5.7,mww,72,36,7.767,0.62,us,us7000u78j,2026-12-19T08:11:41.802Z,"252 km SE of Masohi, Indonesia",earthquake,9.53,1.854,0.073,18,reviewed,us,us

@@ -183,6 +183,18 @@
  ],
  "felt": [
   {
+   "waktu_wib": "13:45:43 WIB",
+   "tanggal": "20 Des 2026",
+   "datetime_utc": "2026-12-20T06:45:43+00:00",
+   "lat": -2.75,
+   "lon": 122.17,
+   "mag": 3.8,
+   "depth_km": 5.0,
+   "wilayah": "Pusat gempa berada di laut 30 km timur Morowali",
+   "potensi": "",
+   "dirasakan": "III Morowali"
+  },
+  {
    "waktu_wib": "13:03:03 WIB",
    "tanggal": "19 Des 2026",
    "datetime_utc": "2026-12-19T06:03:03+00:00",
@@ -349,18 +361,6 @@
    "wilayah": "Pusat gempa berada di darat 11 km timur laut Jantho, Aceh Besar",
    "potensi": "",
    "dirasakan": "IV Banda Aceh, IV Aceh Besar, III Aceh Jaya, III Sigli, III Pidie Jaya"
-  },
-  {
-   "waktu_wib": "01:01:21 WIB",
-   "tanggal": "10 Des 2026",
-   "datetime_utc": "2026-12-09T18:01:21+00:00",
-   "lat": -8.89,
-   "lon": 111.44,
-   "mag": 5.3,
-   "depth_km": 10.0,
-   "wilayah": "Pusat gempa berada di laut 87 km tenggara Pacitan",
-   "potensi": "",
-   "dirasakan": "III Malang, II-III Pacitan, II-III Trenggalek, II Bantul, II Kulonprogo, II Nganjuk, II Ponorogo, II Tulungagung"
   }
  ]
 }

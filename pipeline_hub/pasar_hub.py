@@ -291,6 +291,10 @@ def load(root: str) -> dict:
             if marker not in html:
                 raise RuntimeError(f"placeholder {marker} tidak ada di hub.template.html")
             html = html.replace(marker, markup)
+        # Jendela grafik kumulatif MSCI selalu 15 tahun, jadi bulan awalnya maju tiap factsheet.
+        if "{{MSCI_START}}" not in html:
+            raise RuntimeError("token {{MSCI_START}} tidak ada di hub.template.html")
+        html = html.replace("{{MSCI_START}}", long_date(msci["cumulative"]["start"] + "-01")[2:])
         leftover = html.count("<!--FIG:")
         if leftover:
             raise RuntimeError(f"masih ada {leftover} placeholder <!--FIG:...--> yang belum terisi")

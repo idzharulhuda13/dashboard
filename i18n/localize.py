@@ -81,7 +81,7 @@ KEEP_PHRASES = [
     "Sumatera", "Sulawesi", "Kalimantan", "Jawa", "Papua", "Maluku", "Kepulauan", "Laut",
     "Bahasa Indonesia", "Selat", "Teluk", "Samudra", "Pegunungan", "Barat Daya", "Barat",
     "Timur", "Utara", "Selatan", "Tengah", "Tenggara", "Daya", "Kota", "Kabupaten", "Kab.",
-    "Pusat gempa berada di", "Pusmendik",
+    "Pusat gempa berada di", "Pusmendik", "Seram Bagian Timur",
 ]
 
 

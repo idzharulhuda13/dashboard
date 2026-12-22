@@ -375,6 +375,12 @@ def check_5_skeleton(index_path: str, template_path: str):
     reconstructed = re.sub(r'<svg class="window-fig".*?</svg>', '<!--__FIG__-->', reconstructed, flags=re.DOTALL)
     template_skeleton = re.sub(r'<!--FIG:(?:pasar|ekonomi|bumi)_[a-z]+-->', '<!--__FIG__-->', template_skeleton)
 
+    # Bulan awal jendela MSCI dihitung ulang di sini dari payload; halaman harus menulis bulan yang sama.
+    with open(os.path.join(ROOT, "data", "pasar", "msci.json"), encoding="utf-8") as f:
+        year, month = json.load(f)["cumulative"]["start"].split("-")
+    names = ("Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember").split()
+    template_skeleton = template_skeleton.replace("{{MSCI_START}}", f"{names[int(month) - 1]} {year}")
+
     # Isi span[data-fig] ditulis ulang builder dari payload, jadi teksnya dinormalkan dulu;
     # check_4 yang memastikan nilai di halaman benar-benar sama dengan payload.
     reconstructed = re.sub(r'(data-fig="[^"]+"[^>]*>)[^<]*(<)', r'\1__FIGVAL__\2', reconstructed)

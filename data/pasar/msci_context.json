@@ -1,17 +1,18 @@
 {
  "ojk": {
-  "source": "Siaran pers OJK SP 219/OJK/DKPU/XI/2026 (RDK Bulanan Oktober 2026), 5 November 2026",
-  "source_file": "source/ojk-rdkb-okt-2026.md",
-  "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Oktober-2026.aspx",
-  "net_sell_saham_t": 16.88,
-  "net_sell_saham_sep_t": 10.24,
-  "net_buy_sbn_t": 9.55,
-  "net_sell_sbn_sep_t": 0.34,
-  "investor_new_jt": 1.38,
-  "investor_total_jt": 33.55,
-  "ritel_rnth_pct": 47.69,
-  "ritel_rnth_sep_pct": 54.7,
-  "net_redemption_rd_t": 2.28
+  "source": "Siaran pers OJK SP 247/DKPU/OJK/XII/2026 (RDK Bulanan November 2026), 8 Desember 2026",
+  "source_file": "source/ojk-rdkb-nov-2026.md",
+  "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-November-2026.aspx",
+  "period": "2026-11",
+  "prev_period": "2026-10",
+  "net_sell_saham_t": 2.76,
+  "net_sell_saham_prev_t": 16.88,
+  "net_buy_sbn_t": 26.16,
+  "net_buy_sbn_prev_t": 9.55,
+  "investor_new_jt": 1.37,
+  "investor_total_jt": 34.92,
+  "rnth_saham_t": 14.42,
+  "rnth_saham_prev_t": 16.31
  },
  "msci_release": {
   "consultation": {

@@ -11,7 +11,7 @@ import base64
 import hashlib
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from dateline import long_date, stamp as dateline_stamp  # noqa: E402
+from dateline import MONTHS, long_date, stamp as dateline_stamp  # noqa: E402
 
 def get_base_dir():
     # Base dashboard project root
@@ -46,10 +46,11 @@ def fmt_signed(val, decimals=2):
     return ("+" if val > 0 else "") + fmt_num(val, decimals)
 
 
+# {month} = bulan factsheet, {year} = tahunnya.
 RETURN_ROWS = (
-    ("1m", "Oktober saja"),
+    ("1m", "{month} saja"),
     ("3m", "3 bulan terakhir"),
-    ("ytd", "2026 sampai akhir Oktober"),
+    ("ytd", "{year} sampai akhir {month}"),
     ("1y", "12 bulan terakhir"),
     ("3y", "Rata-rata per tahun, 3 tahun"),
     ("5y", "Rata-rata per tahun, 5 tahun"),
@@ -61,6 +62,10 @@ VALUATION_ROWS = (
     ("pe_fwd", "P/E perkiraan: harga untuk Rp1 laba tahun depan", "Rp"),
     ("pbv", "P/BV: harga untuk Rp1 aset bersih", "Rp"),
 )
+
+def month_year(ym):
+    return f"{MONTHS[int(ym[5:7]) - 1]} {ym[:4]}"
+
 
 def main():
     base_dir = get_base_dir()
@@ -109,6 +114,7 @@ def main():
     factsheet_cap = meta_raw["index_float_cap_bn"]
     as_of = meta_raw["as_of"]
     as_of_long = long_date(as_of)
+    month = MONTHS[int(as_of[5:7]) - 1]
 
     perf = raw_data["performance"]
     fund = raw_data["fundamentals"]
@@ -126,7 +132,7 @@ def main():
     if review_res.get("additions"):
         print("FATAL: additions present; page copy assumes none")
         sys.exit(1)
-    out_rows = [c for c in constituents_raw if c["name"].upper() in out_names]
+    out_rows = [by_upper[n.upper()] for n in review_res.get("deletions", [])]  # urutan daftar MSCI, bukan porsi
     out_count = len(out_rows)
     out_weight = round(sum(c["weight_pct"] for c in out_rows), 2)
     remain_count = len(constituents_raw) - out_count
@@ -136,6 +142,16 @@ def main():
     eps_change = round(((1 + perf["indonesia"]["1m"] / 100) / (1 + pe_change / 100) - 1) * 100, 2)
     pe_vs_em = round(fund["indonesia"]["pe"] / fund["em"]["pe"] * 100)
     ytd_gap = round(perf["em"]["ytd"] - perf["indonesia"]["ytd"], 2)
+    # Beberapa kalimat ditulis untuk arah tertentu. Kalau bulan berikutnya berbalik, tulis ulang kalimatnya.
+    if not (perf["indonesia"]["1m"] > 0 and pe_change > 0 and perf["em"]["1m"] < 0
+            and fund["indonesia"]["pe_fwd"] > fund["em"]["pe_fwd"]):
+        print("FATAL: arah bulan ini beda dari kalimat di template (indeks naik, P/E naik, negara berkembang "
+              "turun, P/E perkiraan Indonesia di atas negara berkembang); tulis ulang lalu ubah syarat ini")
+        sys.exit(1)
+    if ojk["period"] != as_of[:7]:
+        print(f"FATAL: data OJK {ojk['period']} beda bulan dari factsheet {as_of[:7]}")
+        sys.exit(1)
+    top5_banks = sum("Bank" in c["name"] for c in constituents_raw[:5])
     cum_multiple = round(cum["em"] / cum["indonesia"], 1)
 
     def f(r, d):
@@ -181,7 +197,7 @@ def main():
     returns_rows = []
     for key, label in RETURN_ROWS:
         returns_rows.append({
-            "key": key, "label": label,
+            "key": key, "label": label.format(month=month, year=as_of[:4]),
             "values": [{"series": s, "name": n, "r": perf[s][key], "d": f"{fmt_signed(perf[s][key], 2)}%"}
                        for s, n in series],
         })
@@ -247,19 +263,21 @@ def main():
             "pe_id": f(fund["indonesia"]["pe"], fmt_num(fund["indonesia"]["pe"], 2)),
             "pe_em": f(fund["em"]["pe"], fmt_num(fund["em"]["pe"], 2)),
             "pe_acwi": f(fund["acwi_imi"]["pe"], fmt_num(fund["acwi_imi"]["pe"], 2)),
+            "pe_fwd_id": f(fund["indonesia"]["pe_fwd"], fmt_num(fund["indonesia"]["pe_fwd"], 2)),
+            "pe_fwd_em": f(fund["em"]["pe_fwd"], fmt_num(fund["em"]["pe_fwd"], 2)),
             "pe_prev": f(prev["pe"], fmt_num(prev["pe"], 2)),
             "pe_change": pct(pe_change),
             "eps_change": pct(eps_change),
             "pe_vs_em": f(pe_vs_em, str(pe_vs_em)),
             "div_yld_id": f(fund["indonesia"]["div_yld"], f"{fmt_num(fund['indonesia']['div_yld'], 2)}%"),
             "ojk_sell": f(ojk["net_sell_saham_t"], f"Rp{fmt_num(ojk['net_sell_saham_t'], 2)} T"),
-            "ojk_sell_sep": f(ojk["net_sell_saham_sep_t"], f"Rp{fmt_num(ojk['net_sell_saham_sep_t'], 2)} T"),
+            "ojk_sell_prev": f(ojk["net_sell_saham_prev_t"], f"Rp{fmt_num(ojk['net_sell_saham_prev_t'], 2)} T"),
             "ojk_sbn": f(ojk["net_buy_sbn_t"], f"Rp{fmt_num(ojk['net_buy_sbn_t'], 2)} T"),
-            "ojk_sbn_sep": f(ojk["net_sell_sbn_sep_t"], f"Rp{fmt_num(ojk['net_sell_sbn_sep_t'], 2)} T"),
+            "ojk_sbn_prev": f(ojk["net_buy_sbn_prev_t"], f"Rp{fmt_num(ojk['net_buy_sbn_prev_t'], 2)} T"),
             "ojk_inv_new": f(ojk["investor_new_jt"], f"{fmt_num(ojk['investor_new_jt'], 2)} juta"),
             "ojk_inv_total": f(ojk["investor_total_jt"], f"{fmt_num(ojk['investor_total_jt'], 2)} juta"),
-            "ojk_ritel": f(ojk["ritel_rnth_pct"], f"{fmt_num(ojk['ritel_rnth_pct'], 2)}%"),
-            "ojk_ritel_sep": f(ojk["ritel_rnth_sep_pct"], f"{fmt_num(ojk['ritel_rnth_sep_pct'], 2)}%"),
+            "ojk_rnth": f(ojk["rnth_saham_t"], f"Rp{fmt_num(ojk['rnth_saham_t'], 2)} T"),
+            "ojk_rnth_prev": f(ojk["rnth_saham_prev_t"], f"Rp{fmt_num(ojk['rnth_saham_prev_t'], 2)} T"),
             "review_wib": {"d": wib(rel["review"]["announce_wib"])},
             "review_out_count": f(out_count, str(out_count)),
             "review_out_weight_pct": f(out_weight, f"{fmt_num(out_weight, 2)}%"),
@@ -271,6 +289,7 @@ def main():
             "bca_weight_pct": f(bca_weight, f"{fmt_num(bca_weight, 2)}%"),
             "nonbank_weight_pct": f(nonbank_weight, fmt_num(nonbank_weight, 2)),
             "nonfin_sector_pct": f(nonfin_sector, fmt_num(nonfin_sector, 2)),
+            "top5_banks": f(top5_banks, ("nol", "satu", "dua", "tiga", "empat", "lima")[top5_banks]),
             "top5_weight_pct": f(top5_weight, f"{fmt_num(top5_weight, 2)}%"),
             "weights_sum_pct": f(weights_sum, f"{fmt_num(weights_sum, 2)}%"),
             "sectors_sum_pct": f(sector_sum, f"{fmt_num(sector_sum, 2)} persen"),
@@ -340,6 +359,24 @@ def main():
 
     if placeholder_fonts not in template_str:
         print(f"FATAL: Placeholder '{placeholder_fonts}' not found in template")
+        sys.exit(1)
+
+    # Teks yang ikut bulan factsheet. Dua catatan pembulatan hanya ditulis kalau memang ada selisihnya.
+    tokens = {
+        "MONTH": month, "PREV_MONTH": MONTHS[int(prev["as_of"][5:7]) - 1], "PERIOD": month_year(as_of),
+        "START": month_year(cum["start"]), "AS_OF": as_of_long, "YEAR": as_of[:4],
+        "CUM_ID": f"US${fmt_num(cum['indonesia'], 2)}", "YTD_ABS": fmt_num(abs(perf["indonesia"]["ytd"]), 2),
+        "PE_ID": fmt_num(fund["indonesia"]["pe"], 2), "PE_EM": fmt_num(fund["em"]["pe"], 2), "OJK_URL": ojk["url"],
+        "SECTOR_NOTE": "" if sector_sum == 100 else ", selisih dari 100 karena pembulatan di factsheet",
+        "CAP_NOTE": "sama dengan factsheet" if caps_sum == factsheet_cap else "beda tipis dari factsheet, juga karena pembulatan",
+    }
+    for key, value in tokens.items():
+        if "{{" + key + "}}" not in template_str:
+            print(f"FATAL: token {key} tidak dipakai di template")
+            sys.exit(1)
+        template_str = template_str.replace("{{" + key + "}}", value)
+    if "{{" in template_str:
+        print("FATAL: masih ada token {{...}} yang belum terisi")
         sys.exit(1)
 
     # Inject

@@ -236,25 +236,25 @@ def main():
 
     # Previous month's P/E (comparison factsheet), same layout parse.
     prev = data["prev"]
-    prev_layout = _sp.run(["pdftotext", "-layout", os.path.join(src_dir, "source", "msci-indonesia-index-net.pdf"), "-"],
+    prev_layout = _sp.run(["pdftotext", "-layout", os.path.join(src_dir, prev["source_pdf"]), "-"],
                           check=True, capture_output=True, text=True).stdout
     mp = _re0.search(r"^\s*MSCI Indonesia\s+((?:-?\d+\.\d+\s+){11}-?\d+\.\d+)\s*$", prev_layout, _re0.M)
     pv = [float(v) for v in mp.group(1).split()] if mp else []
     if not pv or (pv[9], pv[11]) != (prev["pe"], prev["pbv"]):
-        fails.append(f"prev P/E, P/BV: payload {prev['pe']}/{prev['pbv']} vs Sep PDF {pv[9:12] if pv else None}")
+        fails.append(f"prev P/E, P/BV: payload {prev['pe']}/{prev['pbv']} vs {prev['source_pdf']} {pv[9:12] if pv else None}")
 
     # Context outside the factsheet: every figure must appear verbatim in the saved source text.
     ctx = data["context"]
     with open(os.path.join(src_dir, ctx["ojk"]["source_file"]), encoding="utf-8") as of:
         ojk_txt = of.read()
-    for k, phrase in (("net_sell_saham_t", "net sell* tercatat sebesar Rp{v} triliun"),
-                      ("net_sell_saham_sep_t", "(September 2026: *net sell* Rp{v} triliun)"),
-                      ("net_buy_sbn_t", "*net buy* sebesar Rp{v} triliun secara *mtm*"),
-                      ("net_sell_sbn_sep_t", "(September 2026: *net sell* Rp{v} triliun)"),
+    for k, phrase in (("net_sell_saham_t", "di pasar saham terpantau mereda pada bulan laporan, dengan *net sell* tercatat Rp{v} triliun"),
+                      ("net_sell_saham_prev_t", "dibandingkan Oktober 2026 (*net sell* Rp{v} triliun)"),
+                      ("net_buy_sbn_t", "membukukan *net buy* sebesar Rp{v} triliun secara *mtm*"),
+                      ("net_buy_sbn_prev_t", "(Oktober 2026: *net buy* Rp{v} triliun)"),
                       ("investor_new_jt", "penambahan investor baru sebanyak {v} juta"),
                       ("investor_total_jt", "menjadi {v} juta investor"),
-                      ("ritel_rnth_pct", "individu sebesar {v} persen"),
-                      ("ritel_rnth_sep_pct", "(September 2026: {v} persen)")):
+                      ("rnth_saham_t", "(RNTH) pasar saham tercatat sebesar Rp{v} triliun pada November 2026"),
+                      ("rnth_saham_prev_t", "dibandingkan Rp{v} triliun pada bulan sebelumnya")):
         v = f"{ctx['ojk'][k]:.2f}".replace(".", ",")
         if phrase.format(v=v) not in ojk_txt:
             fails.append(f"OJK {k}={v}: phrase not found in {ctx['ojk']['source_file']}")
@@ -303,7 +303,7 @@ def main():
         for e in fails[:20]:
             print(f"  - {e}")
         sys.exit(1)
-    print("[PASS] Payload matches factsheet PDF (layout re-read), Sep factsheet, OJK text, and MSCI releases")
+    print("[PASS] Payload matches factsheet PDF (layout re-read), previous factsheet, OJK text, and MSCI releases")
 
     # 1c. Derived figures, recomputed here
     banks = [c for c in constituents if "Bank" in c["name"]]
@@ -314,6 +314,9 @@ def main():
     perf, fund, cum = data["performance"], data["fundamentals"], data["cumulative"]
     pe_change = round((fund["indonesia"]["pe"] / prev["pe"] - 1) * 100, 2)
     eps_change = round(((1 + perf["indonesia"]["1m"] / 100) / (1 + pe_change / 100) - 1) * 100, 2)
+    def signed(v):
+        return ("+" if v > 0 else "") + fmt_ind(v, 2) + "%"
+
     derived = {
         "bank_weight_pct": fmt_ind(four_banks_weight, 2),
         "top5_weight_pct": fmt_ind(top5_weight, 2) + "%",
@@ -322,12 +325,14 @@ def main():
         "sim_index_drop_pct": fmt_ind(round(four_banks_weight * 0.10, 1), 1),
         "sim_index_exact": fmt_ind(round(four_banks_weight * 0.10, 3), 3) + "%",
         "ytd_gap": fmt_ind(round(perf["em"]["ytd"] - perf["indonesia"]["ytd"], 2), 2),
-        "pe_change": fmt_ind(pe_change, 2) + "%",
-        "eps_change": fmt_ind(eps_change, 2) + "%",
+        "pe_change": signed(pe_change),
+        "eps_change": signed(eps_change),
+        "m1_id": signed(perf["indonesia"]["1m"]),
+        "top5_banks": ("nol", "satu", "dua", "tiga", "empat", "lima")[sum("Bank" in c["name"] for c in constituents[:5])],
         "pe_vs_em": str(round(fund["indonesia"]["pe"] / fund["em"]["pe"] * 100)),
         "cum_id": "US$" + fmt_ind(cum["indonesia"], 2),
-        "ytd_id": fmt_ind(perf["indonesia"]["ytd"], 2) + "%",
-        "ytd_em": "+" + fmt_ind(perf["em"]["ytd"], 2) + "%",
+        "ytd_id": signed(perf["indonesia"]["ytd"]),
+        "ytd_em": signed(perf["em"]["ytd"]),
     }
     print(f"[PASS] Recomputed derived figures: {derived}")
 

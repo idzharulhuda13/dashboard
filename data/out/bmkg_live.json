@@ -1,6 +1,18 @@
 {
  "latest": [
   {
+   "waktu_wib": "16:30:16 WIB",
+   "tanggal": "22 Des 2026",
+   "datetime_utc": "2026-12-22T09:30:16+00:00",
+   "lat": -6.18,
+   "lon": 104.31,
+   "mag": 5.1,
+   "depth_km": 18.0,
+   "wilayah": "87 km BaratDaya TANGGAMUS-LAMPUNG",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
    "waktu_wib": "13:03:03 WIB",
    "tanggal": "19 Des 2026",
    "datetime_utc": "2026-12-19T06:03:03+00:00",
@@ -167,21 +179,45 @@
    "wilayah": "108 km Tenggara MELONGUANE-SULUT",
    "potensi": "Tidak berpotensi tsunami",
    "dirasakan": ""
-  },
-  {
-   "waktu_wib": "20:17:44 WIB",
-   "tanggal": "02 Des 2026",
-   "datetime_utc": "2026-12-02T13:17:44+00:00",
-   "lat": -0.76,
-   "lon": 99.71,
-   "mag": 5.5,
-   "depth_km": 55.0,
-   "wilayah": "49 km BaratDaya PARIAMAN-SUMBAR",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
   }
  ],
  "felt": [
+  {
+   "waktu_wib": "05:52:10 WIB",
+   "tanggal": "23 Des 2026",
+   "datetime_utc": "2026-12-22T22:52:10+00:00",
+   "lat": -6.83,
+   "lon": 107.09,
+   "mag": 3.0,
+   "depth_km": 9.0,
+   "wilayah": "Pusat gempa berada di darat 5 km Barat Daya Kab. Cianjur",
+   "potensi": "",
+   "dirasakan": "II - III Warungkondang, II Cilaku, II Cipanas, III Cianjur"
+  },
+  {
+   "waktu_wib": "16:30:16 WIB",
+   "tanggal": "22 Des 2026",
+   "datetime_utc": "2026-12-22T09:30:16+00:00",
+   "lat": -6.18,
+   "lon": 104.31,
+   "mag": 5.1,
+   "depth_km": 18.0,
+   "wilayah": "Pusat gempa berada di laut 87 km Barat Daya Tanggamus",
+   "potensi": "",
+   "dirasakan": "III Bengkunat, III Pematang Sawah, III Lemong, II - III Liwa, II Semaka"
+  },
+  {
+   "waktu_wib": "16:11:55 WIB",
+   "tanggal": "22 Des 2026",
+   "datetime_utc": "2026-12-22T09:11:55+00:00",
+   "lat": -8.04,
+   "lon": 107.9,
+   "mag": 4.2,
+   "depth_km": 20.0,
+   "wilayah": "Pusat gempa berada di laut 75 km arah Barat Daya Kab. Pangandaran",
+   "potensi": "",
+   "dirasakan": "III Pamarican, III Batu Hiu, II-III Cimerak, II - III Cijulang, II Pangandaran, II Cibereum, II Ciwidey, II Cikadu, II Caringin, II Cikajang, II Cianjur, II Tarogong Selatan, II Mekar Wangi, II Pameungpeuk"
+  },
   {
    "waktu_wib": "09:21:26 WIB",
    "tanggal": "22 Des 2026",
@@ -325,42 +361,6 @@
    "wilayah": "Pusat gempa berada di darat 7 km barat Bener Meriah",
    "potensi": "",
    "dirasakan": "III-IV Bener Meriah, III-IV Aceh Tengah"
-  },
-  {
-   "waktu_wib": "18:55:11 WIB",
-   "tanggal": "10 Des 2026",
-   "datetime_utc": "2026-12-10T11:55:11+00:00",
-   "lat": -5.35,
-   "lon": 104.65,
-   "mag": 3.5,
-   "depth_km": 2.0,
-   "wilayah": "Pusat gempa berada di darat 15 km Utara Tanggamus",
-   "potensi": "",
-   "dirasakan": "III Tanggamus"
-  },
-  {
-   "waktu_wib": "17:53:29 WIB",
-   "tanggal": "10 Des 2026",
-   "datetime_utc": "2026-12-10T10:53:29+00:00",
-   "lat": -8.54,
-   "lon": 116.04,
-   "mag": 3.6,
-   "depth_km": 7.0,
-   "wilayah": "Pusat gempa berada di laut 19 km barat laut Lombok Barat",
-   "potensi": "",
-   "dirasakan": "III Kota Mataram , III Kab. Lombok Barat, II Kab. Lombok Tengah"
-  },
-  {
-   "waktu_wib": "15:17:47 WIB",
-   "tanggal": "10 Des 2026",
-   "datetime_utc": "2026-12-10T08:17:47+00:00",
-   "lat": -5.34,
-   "lon": 104.63,
-   "mag": 3.3,
-   "depth_km": 5.0,
-   "wilayah": "Pusat gempa berada di darat 16 km utara Tanggamus",
-   "potensi": "",
-   "dirasakan": "II Tanggamus"
   }
  ]
 }

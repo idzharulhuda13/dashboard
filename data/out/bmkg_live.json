@@ -183,6 +183,18 @@
  ],
  "felt": [
   {
+   "waktu_wib": "20:28:36 WIB",
+   "tanggal": "23 Des 2026",
+   "datetime_utc": "2026-12-23T13:28:36+00:00",
+   "lat": -0.31,
+   "lon": 100.25,
+   "mag": 2.9,
+   "depth_km": 9.0,
+   "wilayah": "Pusat gempa berada di darat 13 km barat Bukittinggi",
+   "potensi": "",
+   "dirasakan": "II Bukittinggi"
+  },
+  {
    "waktu_wib": "05:52:10 WIB",
    "tanggal": "23 Des 2026",
    "datetime_utc": "2026-12-22T22:52:10+00:00",
@@ -349,18 +361,6 @@
    "wilayah": "Pusat gempa berada di laut 39 km utara Dompu",
    "potensi": "",
    "dirasakan": "III Bima"
-  },
-  {
-   "waktu_wib": "15:26:07 WIB",
-   "tanggal": "11 Des 2026",
-   "datetime_utc": "2026-12-11T08:26:07+00:00",
-   "lat": 4.72,
-   "lon": 96.8,
-   "mag": 3.8,
-   "depth_km": 3.0,
-   "wilayah": "Pusat gempa berada di darat 7 km barat Bener Meriah",
-   "potensi": "",
-   "dirasakan": "III-IV Bener Meriah, III-IV Aceh Tengah"
   }
  ]
 }

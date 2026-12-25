@@ -42,3 +42,4 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-18T07:06:48.168Z,-9.4871,121.3981,104.467,5.9,mww,89,36,4.735,1.01,us,us7000u6yx,2026-12-18T09:52:28.140Z,"76 km SSW of Ende, Indonesia",earthquake,9.3,5.914,0.055,32,reviewed,us,us
 2026-12-19T06:03:01.622Z,-5.059,130.4188,10,5.7,mww,72,36,7.767,0.62,us,us7000u78j,2026-12-19T08:11:41.802Z,"252 km SE of Masohi, Indonesia",earthquake,9.53,1.854,0.073,18,reviewed,us,us
 2026-12-22T09:30:13.456Z,-6.0516,104.4741,30.82,5,mb,85,54,4.533,1.1,us,us7000u7v7,2026-12-22T09:57:49.040Z,"111 km SW of Bandar Lampung, Indonesia",earthquake,9.06,3.962,0.085,76,reviewed,us,us
+2026-12-24T14:22:39.831Z,-2.1893,98.8987,10,5.2,mww,67,61,6.336,0.91,us,us7000u8bi,2026-12-24T15:17:03.860Z,"78 km WSW of Tuapejat, Indonesia",earthquake,8.37,1.858,0.11,8,reviewed,us,us

@@ -1,6 +1,30 @@
 {
  "latest": [
   {
+   "waktu_wib": "21:37:10 WIB",
+   "tanggal": "24 Des 2026",
+   "datetime_utc": "2026-12-24T14:37:10+00:00",
+   "lat": 5.62,
+   "lon": 126.52,
+   "mag": 5.6,
+   "depth_km": 53.0,
+   "wilayah": "114 km BaratLaut PULAUKARATUNG-SULUT",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
+   "waktu_wib": "21:22:38 WIB",
+   "tanggal": "24 Des 2026",
+   "datetime_utc": "2026-12-24T14:22:38+00:00",
+   "lat": -2.28,
+   "lon": 98.71,
+   "mag": 5.4,
+   "depth_km": 10.0,
+   "wilayah": "99 km BaratDaya KEP-MENTAWAI-SUMBAR",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
    "waktu_wib": "16:30:16 WIB",
    "tanggal": "22 Des 2026",
    "datetime_utc": "2026-12-22T09:30:16+00:00",
@@ -155,33 +179,21 @@
    "wilayah": "89 km TimurLaut BANGKALAN-JATIM",
    "potensi": "Tidak berpotensi tsunami",
    "dirasakan": ""
-  },
-  {
-   "waktu_wib": "18:32:10 WIB",
-   "tanggal": "03 Des 2026",
-   "datetime_utc": "2026-12-03T11:32:10+00:00",
-   "lat": -8.37,
-   "lon": 121.4,
-   "mag": 5.5,
-   "depth_km": 10.0,
-   "wilayah": "35 km TimurLaut MBAY-NAGEKEO-NTT",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
-  },
-  {
-   "waktu_wib": "03:07:16 WIB",
-   "tanggal": "03 Des 2026",
-   "datetime_utc": "2026-12-02T20:07:16+00:00",
-   "lat": 3.05,
-   "lon": 126.91,
-   "mag": 5.2,
-   "depth_km": 80.0,
-   "wilayah": "108 km Tenggara MELONGUANE-SULUT",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
   }
  ],
  "felt": [
+  {
+   "waktu_wib": "21:22:38 WIB",
+   "tanggal": "24 Des 2026",
+   "datetime_utc": "2026-12-24T14:22:38+00:00",
+   "lat": -2.28,
+   "lon": 98.71,
+   "mag": 5.4,
+   "depth_km": 10.0,
+   "wilayah": "Pusat gempa berada di laut 99 km BaratDaya Kep-Mentawai",
+   "potensi": "",
+   "dirasakan": "III-IV Siberut Selatan"
+  },
   {
    "waktu_wib": "20:28:36 WIB",
    "tanggal": "23 Des 2026",
@@ -349,18 +361,6 @@
    "wilayah": "Pusat gempa berada di darat 67 km barat laut Poso",
    "potensi": "",
    "dirasakan": "II-III Parigi"
-  },
-  {
-   "waktu_wib": "09:05:55 WIB",
-   "tanggal": "12 Des 2026",
-   "datetime_utc": "2026-12-12T02:05:55+00:00",
-   "lat": -8.18,
-   "lon": 118.47,
-   "mag": 3.8,
-   "depth_km": 10.0,
-   "wilayah": "Pusat gempa berada di laut 39 km utara Dompu",
-   "potensi": "",
-   "dirasakan": "III Bima"
   }
  ]
 }

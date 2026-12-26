@@ -1,6 +1,18 @@
 {
  "latest": [
   {
+   "waktu_wib": "04:52:21 WIB",
+   "tanggal": "26 Des 2026",
+   "datetime_utc": "2026-12-25T21:52:21+00:00",
+   "lat": 0.97,
+   "lon": 119.82,
+   "mag": 5.9,
+   "depth_km": 10.0,
+   "wilayah": "104 km BaratLaut TOLI-TOLI-SULTENG",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
    "waktu_wib": "21:37:10 WIB",
    "tanggal": "24 Des 2026",
    "datetime_utc": "2026-12-24T14:37:10+00:00",
@@ -167,21 +179,21 @@
    "wilayah": "74 km BaratLaut ROTENDAO-NTT",
    "potensi": "Tidak berpotensi tsunami",
    "dirasakan": ""
-  },
-  {
-   "waktu_wib": "13:03:18 WIB",
-   "tanggal": "06 Des 2026",
-   "datetime_utc": "2026-12-06T06:03:18+00:00",
-   "lat": -6.25,
-   "lon": 113.07,
-   "mag": 5.1,
-   "depth_km": 595.0,
-   "wilayah": "89 km TimurLaut BANGKALAN-JATIM",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
   }
  ],
  "felt": [
+  {
+   "waktu_wib": "04:52:21 WIB",
+   "tanggal": "26 Des 2026",
+   "datetime_utc": "2026-12-25T21:52:21+00:00",
+   "lat": 0.97,
+   "lon": 119.82,
+   "mag": 5.9,
+   "depth_km": 10.0,
+   "wilayah": "Pusat gempa berada di laut 104 km Barat Laut Toli-Toli",
+   "potensi": "",
+   "dirasakan": "IV Toli-Toli, IV Dampelas"
+  },
   {
    "waktu_wib": "21:22:38 WIB",
    "tanggal": "24 Des 2026",
@@ -347,18 +359,6 @@
    "mag": 3.0,
    "depth_km": 5.0,
    "wilayah": "Pusat gempa berada di laut 68 km Barat Laut Poso",
-   "potensi": "",
-   "dirasakan": "II-III Parigi"
-  },
-  {
-   "waktu_wib": "18:17:09 WIB",
-   "tanggal": "15 Des 2026",
-   "datetime_utc": "2026-12-15T11:17:09+00:00",
-   "lat": -0.96,
-   "lon": 120.33,
-   "mag": 3.2,
-   "depth_km": 11.0,
-   "wilayah": "Pusat gempa berada di darat 67 km barat laut Poso",
    "potensi": "",
    "dirasakan": "II-III Parigi"
   }

@@ -45,3 +45,4 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-24T14:22:39.831Z,-2.1893,98.8987,10,5.2,mww,67,61,6.336,0.91,us,us7000u8bi,2026-12-24T15:17:03.860Z,"78 km WSW of Tuapejat, Indonesia",earthquake,8.37,1.858,0.11,8,reviewed,us,us
 2026-12-25T21:52:23.612Z,0.8933,119.93,35,5.5,mb,64,56,5.871,0.89,us,us7000u8jv,2026-12-26T00:00:43.386Z,"199 km N of Palu, Indonesia",earthquake,7.98,1.912,0.078,57,reviewed,us,us
 2026-12-26T21:08:37.510Z,-6.9537,123.4662,639.433,5.5,mww,33,96,4.168,0.89,us,us7000u8pf,2026-12-26T23:13:31.381Z,"190 km SSE of Baubau, Indonesia",earthquake,12.47,12.804,0.103,9,reviewed,us,us
+2026-12-27T04:03:08.377Z,-3.1129,127.2231,10,5.4,mb,52,58,7.689,1.05,us,us7000u8rs,2026-12-27T06:10:20.489Z,"124 km WNW of Ambon, Indonesia",earthquake,9.58,1.877,0.08,53,reviewed,us,us

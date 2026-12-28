@@ -1,6 +1,18 @@
 {
  "latest": [
   {
+   "waktu_wib": "11:03:09 WIB",
+   "tanggal": "27 Des 2026",
+   "datetime_utc": "2026-12-27T04:03:09+00:00",
+   "lat": -3.12,
+   "lon": 127.17,
+   "mag": 5.2,
+   "depth_km": 10.0,
+   "wilayah": "17 km TimurLaut BURU-MALUKU",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
    "waktu_wib": "09:30:33 WIB",
    "tanggal": "27 Des 2026",
    "datetime_utc": "2026-12-27T02:30:33+00:00",
@@ -167,21 +179,45 @@
    "wilayah": "138 km BaratDaya MALUKUTENGGARA",
    "potensi": "Tidak berpotensi tsunami",
    "dirasakan": ""
-  },
-  {
-   "waktu_wib": "12:56:01 WIB",
-   "tanggal": "08 Des 2026",
-   "datetime_utc": "2026-12-08T05:56:01+00:00",
-   "lat": -7.62,
-   "lon": 128.15,
-   "mag": 5.4,
-   "depth_km": 150.0,
-   "wilayah": "71 km TimurLaut MALUKUBRTDAYA",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
   }
  ],
  "felt": [
+  {
+   "waktu_wib": "03:48:32 WIB",
+   "tanggal": "28 Des 2026",
+   "datetime_utc": "2026-12-27T20:48:32+00:00",
+   "lat": -6.72,
+   "lon": 107.37,
+   "mag": 3.2,
+   "depth_km": 5.0,
+   "wilayah": "Pusat gempa berada di darat 20 km barat daya Kab. Purwakarta",
+   "potensi": "",
+   "dirasakan": "II - III Plered, II - III Darangdan, II - III Cipeundeuy, II - III Tegalwaru"
+  },
+  {
+   "waktu_wib": "18:05:35 WIB",
+   "tanggal": "27 Des 2026",
+   "datetime_utc": "2026-12-27T11:05:35+00:00",
+   "lat": -9.69,
+   "lon": 114.8,
+   "mag": 4.4,
+   "depth_km": 10.0,
+   "wilayah": "Pusat gempa berada di laut 110 km Barat Daya Kuta Selatan",
+   "potensi": "",
+   "dirasakan": "II Kuta Selatan"
+  },
+  {
+   "waktu_wib": "11:03:09 WIB",
+   "tanggal": "27 Des 2026",
+   "datetime_utc": "2026-12-27T04:03:09+00:00",
+   "lat": -3.12,
+   "lon": 127.17,
+   "mag": 5.2,
+   "depth_km": 10.0,
+   "wilayah": "Pusat gempa berada di laut 17 km Timur Laut Buru",
+   "potensi": "",
+   "dirasakan": "IV Namlea"
+  },
   {
    "waktu_wib": "04:52:21 WIB",
    "tanggal": "26 Des 2026",
@@ -325,42 +361,6 @@
    "wilayah": "Pusat gempa berada di darat 7 km timur Padang Panjang",
    "potensi": "",
    "dirasakan": "II - III Padang Panjang, II - III Tanah Datar"
-  },
-  {
-   "waktu_wib": "09:48:19 WIB",
-   "tanggal": "17 Des 2026",
-   "datetime_utc": "2026-12-17T02:48:19+00:00",
-   "lat": -4.07,
-   "lon": 121.81,
-   "mag": 2.8,
-   "depth_km": 10.0,
-   "wilayah": "Pusat gempa berada di darat 9 km Barat Daya Kolaka Timur",
-   "potensi": "",
-   "dirasakan": "II - III Kolaka Timur"
-  },
-  {
-   "waktu_wib": "07:47:27 WIB",
-   "tanggal": "16 Des 2026",
-   "datetime_utc": "2026-12-16T00:47:27+00:00",
-   "lat": -8.33,
-   "lon": 120.39,
-   "mag": 3.8,
-   "depth_km": 9.0,
-   "wilayah": "Pusat gempa berada di laut 33 km utara Ruteng Manggarai NTT",
-   "potensi": "",
-   "dirasakan": "III Kab. Manggarai"
-  },
-  {
-   "waktu_wib": "18:51:58 WIB",
-   "tanggal": "15 Des 2026",
-   "datetime_utc": "2026-12-15T11:51:58+00:00",
-   "lat": -0.95,
-   "lon": 120.34,
-   "mag": 3.0,
-   "depth_km": 5.0,
-   "wilayah": "Pusat gempa berada di laut 68 km Barat Laut Poso",
-   "potensi": "",
-   "dirasakan": "II-III Parigi"
   }
  ]
 }

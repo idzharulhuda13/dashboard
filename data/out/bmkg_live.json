@@ -1,6 +1,18 @@
 {
  "latest": [
   {
+   "waktu_wib": "09:16:57 WIB",
+   "tanggal": "31 Des 2026",
+   "datetime_utc": "2026-12-31T02:16:57+00:00",
+   "lat": -9.69,
+   "lon": 111.77,
+   "mag": 6.8,
+   "depth_km": 10.0,
+   "wilayah": "178 km Tenggara TRENGGALEK-JATIM",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
    "waktu_wib": "11:03:09 WIB",
    "tanggal": "27 Des 2026",
    "datetime_utc": "2026-12-27T04:03:09+00:00",
@@ -167,21 +179,45 @@
    "wilayah": "270 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT",
    "potensi": "Tidak berpotensi tsunami",
    "dirasakan": ""
-  },
-  {
-   "waktu_wib": "16:54:58 WIB",
-   "tanggal": "09 Des 2026",
-   "datetime_utc": "2026-12-09T09:54:58+00:00",
-   "lat": -6.09,
-   "lon": 131.56,
-   "mag": 5.2,
-   "depth_km": 111.0,
-   "wilayah": "138 km BaratDaya MALUKUTENGGARA",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
   }
  ],
  "felt": [
+  {
+   "waktu_wib": "09:16:57 WIB",
+   "tanggal": "31 Des 2026",
+   "datetime_utc": "2026-12-31T02:16:57+00:00",
+   "lat": -9.69,
+   "lon": 111.77,
+   "mag": 6.8,
+   "depth_km": 10.0,
+   "wilayah": "Pusat gempa berada di laut 178 km Tenggara Trenggalek",
+   "potensi": "",
+   "dirasakan": "IV Blitar, IV Malang, IV Madiun, III-IV Nganjuk, III-IV Tulungagung, III-IV Trenggalek, III-IV Pacitan, III-IV Ngawi, III-IV Jember, III Banyuwangi, III Sleman, III Bantul, III Kota Denpasar, III Kuta, III Kuta Selatan, III Kab. Gianyar, III Karangasem, II-III Wonosobo, II-III Purbalingga, II-III Cilacap, II-III Purwokerto, II-III Banjarnegara, II-III Temanggung, II-III Wonogiri"
+  },
+  {
+   "waktu_wib": "08:56:40 WIB",
+   "tanggal": "31 Des 2026",
+   "datetime_utc": "2026-12-31T01:56:40+00:00",
+   "lat": -7.93,
+   "lon": 110.5,
+   "mag": 3.3,
+   "depth_km": 14.0,
+   "wilayah": "Pusat gempa berada di darat 14 km barat laut Gunungkidul",
+   "potensi": "",
+   "dirasakan": "II Bantul"
+  },
+  {
+   "waktu_wib": "13:05:47 WIB",
+   "tanggal": "30 Des 2026",
+   "datetime_utc": "2026-12-30T06:05:47+00:00",
+   "lat": -7.63,
+   "lon": 114.1,
+   "mag": 4.6,
+   "depth_km": 20.0,
+   "wilayah": "Pusat gempa berada di laut 15 km timur laut Situbondo",
+   "potensi": "",
+   "dirasakan": "IV Situbondo, III Probolinggo, III Sumenep, III Denpasar"
+  },
   {
    "waktu_wib": "23:36:38 WIB",
    "tanggal": "29 Des 2026",
@@ -325,42 +361,6 @@
    "wilayah": "Pusat gempa berada di laut 75 km arah Barat Daya Kab. Pangandaran",
    "potensi": "",
    "dirasakan": "III Pamarican, III Batu Hiu, II-III Cimerak, II - III Cijulang, II Pangandaran, II Cibereum, II Ciwidey, II Cikadu, II Caringin, II Cikajang, II Cianjur, II Tarogong Selatan, II Mekar Wangi, II Pameungpeuk"
-  },
-  {
-   "waktu_wib": "09:21:26 WIB",
-   "tanggal": "22 Des 2026",
-   "datetime_utc": "2026-12-22T02:21:26+00:00",
-   "lat": -2.08,
-   "lon": 120.68,
-   "mag": 3.7,
-   "depth_km": 4.0,
-   "wilayah": "Pusat gempa berada di darat 64 km Timur Laut Luwu utara",
-   "potensi": "",
-   "dirasakan": "II - III Poso"
-  },
-  {
-   "waktu_wib": "13:45:43 WIB",
-   "tanggal": "20 Des 2026",
-   "datetime_utc": "2026-12-20T06:45:43+00:00",
-   "lat": -2.75,
-   "lon": 122.17,
-   "mag": 3.8,
-   "depth_km": 5.0,
-   "wilayah": "Pusat gempa berada di laut 30 km timur Morowali",
-   "potensi": "",
-   "dirasakan": "III Morowali"
-  },
-  {
-   "waktu_wib": "13:03:03 WIB",
-   "tanggal": "19 Des 2026",
-   "datetime_utc": "2026-12-19T06:03:03+00:00",
-   "lat": -4.92,
-   "lon": 130.44,
-   "mag": 5.9,
-   "depth_km": 15.0,
-   "wilayah": "Pusat gempa berada di laut 201 km barat daya Seram Bagian Timur",
-   "potensi": "",
-   "dirasakan": "II-III Banda"
   }
  ]
 }

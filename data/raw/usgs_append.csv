@@ -48,3 +48,4 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-27T04:03:08.377Z,-3.1129,127.2231,10,5.4,mb,52,58,7.689,1.05,us,us7000u8rs,2026-12-27T06:10:20.489Z,"124 km WNW of Ambon, Indonesia",earthquake,9.58,1.877,0.08,53,reviewed,us,us
 2026-12-28T18:45:33.494Z,0.5208,126.9013,64.499,5.1,mb,80,83,6.637,0.69,us,us7000u91t,2026-12-28T19:30:44.729Z,"61 km WSW of Ternate, Indonesia",earthquake,9.77,7.165,0.063,80,reviewed,us,us
 2026-12-31T02:17:00.127Z,-9.4194,111.8264,67,6,mww,162,17,6.131,0.76,us,us7000u9hv,2026-12-31T03:46:37.308Z,"144 km S of Boyolangu, Indonesia",earthquake,8.75,1.87,0.054,33,reviewed,us,us
+2026-12-31T11:37:04.620Z,-2.1748,138.0829,25.572,5.1,mb,46,70,2.636,0.86,us,us7000u9kz,2026-12-31T11:57:00.040Z,"248 km ESE of Biak, Indonesia",earthquake,9.09,5.574,0.081,49,reviewed,us,us

@@ -1,6 +1,18 @@
 {
  "latest": [
   {
+   "waktu_wib": "18:37:02 WIB",
+   "tanggal": "31 Des 2026",
+   "datetime_utc": "2026-12-31T11:37:02+00:00",
+   "lat": -1.9,
+   "lon": 138.18,
+   "mag": 5.4,
+   "depth_km": 10.0,
+   "wilayah": "47 km TimurLaut KASONAWEJA-PAPUA",
+   "potensi": "Tidak berpotensi tsunami",
+   "dirasakan": ""
+  },
+  {
    "waktu_wib": "09:16:57 WIB",
    "tanggal": "31 Des 2026",
    "datetime_utc": "2026-12-31T02:16:57+00:00",
@@ -165,18 +177,6 @@
    "mag": 5.3,
    "depth_km": 10.0,
    "wilayah": "87 km Tenggara PACITAN-JATIM",
-   "potensi": "Tidak berpotensi tsunami",
-   "dirasakan": ""
-  },
-  {
-   "waktu_wib": "18:07:17 WIB",
-   "tanggal": "09 Des 2026",
-   "datetime_utc": "2026-12-09T11:07:17+00:00",
-   "lat": 3.8,
-   "lon": 123.06,
-   "mag": 5.3,
-   "depth_km": 534.0,
-   "wilayah": "270 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT",
    "potensi": "Tidak berpotensi tsunami",
    "dirasakan": ""
   }
